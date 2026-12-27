@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 88" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <title>Buku terbuka</title>
+  <g stroke="#284792" stroke-width="2.2">
+    <path d="M11 27Q44 19 73 44Q99 21 136 26L145 67Q106 65 82 79Q77 86 67 80Q39 65 3 68Z" fill="#486fd0"/>
+    <path d="M15 22Q48 18 74 42Q103 16 132 21L140 61Q108 60 75 76Q44 61 8 63Z" fill="#dbe7fe"/>
+    <path d="M20 14Q49 12 74 39Q97 13 128 13L135 56Q105 54 75 75Q44 56 14 58Z" fill="#fff"/>
+    <path d="M29 6Q60 12 74 37L75 75Q54 51 24 49Z" fill="#edf3ff"/>
+    <path d="M115 4Q90 11 74 37L75 75Q96 51 123 47Z" fill="#fff"/>
+    <path d="M95 59Q101 56 107 54L111 80L104 76L99 83Z" fill="#ffbd50"/>
+  </g>
+  <g stroke="#7899e2" stroke-width="1.5">
+    <path d="M36 19Q52 24 65 38M35 26Q51 31 65 45M34 33Q44 36 52 42M109 18Q94 25 83 40M110 25Q95 32 84 47M111 32Q104 35 96 42"/>
+  </g>
+  <path d="M74 17V5M65 21l-6-9M83 20l6-10" stroke="#ea9b24" stroke-width="2.7"/>
+</svg>
