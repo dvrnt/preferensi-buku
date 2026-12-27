@@ -20,13 +20,13 @@
 :root {
   color-scheme: light;
   --paper: #fff;
-  --page: #f4f4f4;
-  --ink: #202020;
+  --page: #f6f5f1;
+  --ink: #202634;
   --muted: #595959;
-  --rule: #d9d9d9;
-  --outline: #788292;
-  --blue: #486fd0;
-  --deep: #233e83;
+  --rule: #dedbd4;
+  --outline: #697584;
+  --blue: #3874c7;
+  --deep: #183f82;
   --foil: #ffdb83;
   --highlight: #edf3ff;
   --shadow: 0 12px 40px rgb(0 0 0 / 8%);
@@ -34,7 +34,9 @@
   --display: "Lora", Georgia, "Times New Roman", serif;
   --title: clamp(1.375rem, 4vw, 1.625rem);
   --title-spacing: -.02em;
-  --figure: min(12vw, 5.4rem);
+  --figure: 13.5cqw;
+  --caption: 4.3cqw;
+  --key-label: .875rem;
   --figure-spacing: -.045em;
   --unit-size: .66em;
   --unit-lift: .34em;
@@ -47,7 +49,6 @@
   --normal: 1.3;
   --reading: 1.4;
   --page-width: 45rem;
-  --art-width: clamp(4.5rem, 15vw, 6.25rem);
   --gutter: clamp(16px, 3.5vw, 25px);
   --block: clamp(20px, 4vw, 28px);
   --xs: 4px;
@@ -56,15 +57,15 @@
   --lg: 16px;
   --rule-size: 1px;
   --stroke: 2px;
-  --corner: 10px;
-  --icon: 28px;
+  --corner: 7px;
+  --icon: 15px;
   --key-height: 3.25rem;
   --book-radius: 2px;
-  --row-height: 2.75rem;
-  --spine-height: 1.1rem;
+  --row-height: 2.45rem;
+  --spine-height: .9rem;
   --binding-width: 5px;
   --binding-inset: 5px;
-  --name-width: 9.6em;
+  --name-width: 9.2em;
   --value-width: 4.15em;
   --fade: .2;
   --transition: .15s ease;
@@ -72,11 +73,10 @@
 
 @media (max-width: 36em) {
   :root {
-    --figure: min(23vw, 6.5rem);
     --key-height: 2.875rem;
-    --icon: 25px;
-    --row-height: 2.6rem;
-    --spine-height: 1rem;
+    --icon: 14px;
+    --row-height: 2.3rem;
+    --spine-height: .84rem;
     --binding-inset: 3px;
     --binding-width: 4px;
   }

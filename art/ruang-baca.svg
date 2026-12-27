@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <title>Ruang baca dengan rak buku dan bangku melengkung</title>
+  <defs>
+    <!-- A section of shelving, repeated along the arc of the back wall. -->
+    <g id="books">
+      <path d="M0 0v-23h7V0m4 0v-27h5V0m6 0v-18h12V0m4 0v-25h6V0m4 0v-21h10V0m19 0v-27h7V0m3 0v-23h5V0" fill="#f6e1b9"/>
+      <path d="M7 0v-20h4V0m10 0v-22h7V0m16 0v-18h5V0m12 0-4-24 8-1 4 25m23 0v-22h8V0" fill="#be7952"/>
+      <path d="M16 0v-24h5V0m12 0v-23h5V0m36 0-5-25-5 1 5 24m14 0v-19h5V0" fill="#759f93"/>
+      <path d="M1-17h5m-5 3h5m17 3h4m26 5h4m2-12h5m15-2h4m10 8h6" fill="none" stroke="#fff6d9" stroke-width="2"/>
+    </g>
+    <g id="bay">
+      <rect width="104" height="107" fill="#91684f"/>
+      <path d="M0 8h104v29H0zm0 37h104v29H0zm0 37h104v25H0z" fill="#825e48"/>
+      <use href="#books" x="2" y="35"/>
+      <use href="#books" transform="translate(102 71) scale(-1 1)"/>
+      <use href="#books" x="2" y="106"/>
+      <path d="M0 0v107m103 0V0M0 37h103M0 73h103" stroke="#d6a06f" stroke-width="5"/>
+    </g>
+    <g id="half-stack">
+      <use href="#bay" transform="matrix(1 -.072 0 1 297 27)"/>
+      <use href="#bay" transform="matrix(.95 -.184 0 1 199 46)"/>
+      <use href="#bay" transform="matrix(.85 -.285 0 1 111 76)"/>
+      <use href="#bay" transform="matrix(.74 -.353 0 1 35 112)"/>
+    </g>
+    <g id="sprig" stroke-linecap="round">
+      <path d="M-21 0Q0-5 21 0" fill="none" stroke="#668d75" stroke-width="3"/>
+      <path d="M0 0Q-20 3-23-11Q-8-12 0 0M0 0Q-6-18 10-18Q11-4 0 0M12-1Q15-13 31-10Q24 1 12-1" fill="#659074"/>
+      <path d="M-10-1Q-8-10-18-16Q-22-6-10-1M0 0Q9-12 18-8Q13 0 0 0" fill="#9eb78b"/>
+    </g>
+    <g id="ivy">
+      <use href="#sprig" x="73" y="96" transform="rotate(-23 73 96)"/>
+      <use href="#sprig" x="114" y="78" transform="rotate(-20 114 78)"/>
+      <use href="#sprig" x="155" y="62" transform="rotate(-16 155 62)"/>
+      <use href="#sprig" x="199" y="49" transform="rotate(-12 199 49)"/>
+      <use href="#sprig" x="246" y="37" transform="rotate(-10 246 37)"/>
+      <use href="#sprig" x="291" y="29" transform="rotate(-8 291 29)"/>
+      <use href="#sprig" x="335" y="24"/>
+      <use href="#sprig" x="378" y="22"/>
+    </g>
+    <g id="lamp">
+      <ellipse cy="1" rx="16" ry="5" fill="#604435"/>
+      <path d="M0 0v-42" stroke="#604435" stroke-width="4"/>
+      <rect x="-13" y="-66" width="26" height="43" rx="7" fill="#fff4cb" stroke="#986343" stroke-width="2"/>
+      <path d="M-7-59v28" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="plant">
+      <ellipse cy="10" rx="24" ry="6" fill="#875534" opacity=".14"/>
+      <path d="M-16-15H16L12 9Q0 14-12 9Z" fill="#c47852"/>
+      <path d="M0-12Q-27-42-32-23Q-25-32-9-10M0-12Q-12-39 1-51Q16-43 0-12M0-12Q19-45 29-28Q17-34 9-11" fill="#4d8064"/>
+      <path d="M0-12Q-5-38-23-41Q-28-22 0-12M0-12Q5-41 20-44Q25-28 0-12" fill="#83a275"/>
+      <rect x="-19" y="-16" width="38" height="6" rx="2" fill="#a65f40"/>
+    </g>
+    <pattern id="parquet" width="48" height="36" patternUnits="userSpaceOnUse">
+      <path d="M0 0 24 18 48 0M0 18 24 36 48 18" fill="none" stroke="#dcc0a3" stroke-width="1.5" opacity=".4"/>
+    </pattern>
+    <g id="side-bench" fill="none" stroke-linecap="round">
+      <path d="M34 329Q104 289 178 290" stroke="#885231" stroke-width="24"/>
+      <path d="M34 318Q104 278 178 279" stroke="#b87949" stroke-width="29"/>
+      <path d="M34 310Q104 270 178 271" stroke="#e7b480" stroke-width="26"/>
+      <path d="M34 312Q104 272 178 273" stroke="#d09563" stroke-width="2"/>
+    </g>
+  </defs>
+  <!-- Parquet floor, curved shelves and planters. -->
+  <path id="floor" d="M6 287C6 148 144 66 400 66S794 148 794 287Q794 497 400 504Q6 497 6 287Z" fill="#f8ead6"/>
+  <path d="M6 287C6 148 144 66 400 66S794 148 794 287Q794 497 400 504Q6 497 6 287Z" fill="url(#parquet)"/>
+  <ellipse cx="400" cy="279" rx="231" ry="132" fill="#fffaf0"/>
+  <ellipse cx="400" cy="279" rx="222" ry="124" fill="none" stroke="#ebd7b9" stroke-width="2"/>
+  <g opacity=".88">
+    <use href="#half-stack"/>
+    <use href="#half-stack" transform="translate(800 0) scale(-1 1)"/>
+    <path d="M33 117Q400-62 767 117" fill="none" stroke="#895535" stroke-width="14"/>
+    <path d="M28 111Q400-69 772 111" fill="none" stroke="#d49869" stroke-width="12"/>
+    <use href="#ivy"/>
+    <use href="#ivy" transform="translate(800 0) scale(-1 1)"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M42 223Q400 79 758 223" stroke="#8b5839" stroke-width="25"/>
+    <path d="M42 211Q400 67 758 211" stroke="#bd8154" stroke-width="28"/>
+    <path d="M42 200Q400 56 758 200" stroke="#e7b480" stroke-width="28"/>
+    <path d="M42 203Q400 59 758 203" stroke="#ce935e" stroke-width="2"/>
+  </g>
+  <use href="#lamp" x="42" y="194"/>
+  <use href="#lamp" x="758" y="194"/>
+  <use href="#side-bench"/>
+  <use href="#side-bench" transform="translate(800 0) scale(-1 1)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M42 421Q400 543 758 421" stroke="#8b5839" stroke-width="25"/>
+    <path d="M42 408Q400 530 758 408" stroke="#bd8154" stroke-width="27"/>
+    <path d="M42 397Q400 519 758 397" stroke="#edbb8b" stroke-width="27"/>
+    <path d="M42 397Q400 519 758 397" stroke="#d5996a" stroke-width="2"/>
+  </g>
+  <use href="#plant" x="35" y="400"/>
+  <use href="#plant" x="765" y="400"/>
+</svg>

@@ -11,61 +11,129 @@
 <body>
   <main class="page">
     <header class="masthead">
-      <div>
-        <h1>Buku Favorit Generasi Z</h1>
-        <p class="deck">Survei terhadap 32 responden di Jakarta, <time datetime="2026-12-15">15 Desember 2026</time>.</p>
-      </div>
-      <img class="illustration" src="art/buku-terbuka.svg" width="148" height="88" alt="">
+      <h1>Buku Favorit Generasi Z</h1>
+      <p class="deck">Survei terhadap 32 responden di Jakarta, <time datetime="2026-12-15">15 Desember 2026</time>.</p>
     </header>
 
     <div class="charts">
       <figure class="fiction" aria-label="Kesukaan terhadap buku fiksi">
-        <div class="finding">
-          <strong class="percentage">84,38<span>%</span></strong>
-          <p><b>27 dari 32 responden</b> menyukai buku fiksi.</p>
+        <div class="scene">
+          <img class="room" src="art/ruang-baca.svg" width="800" height="520" alt="">
+          <svg class="readers" id="pembaca" role="img" viewBox="0 0 800 520" aria-labelledby="pictogram-title" stroke-linecap="round" stroke-linejoin="round">
+            <title id="pictogram-title">Setiap pembaca di bangku perpustakaan mewakili satu responden. Sebanyak 27 pembaca berbaju biru menyukai fiksi dan 5 lainnya berbaju putih.</title>
+            <defs>
+              <!-- Coordinates are relative to the seat. The shirt and book inherit the group color. -->
+              <g id="legs-a">
+                <path d="M-15-6Q-24 7-14 14L-6 37H3L-1 10 4 14 10 40H20L17 10Q16 4 9-3Z" fill="#253654"/>
+                <path d="M-4 7L0 19" stroke="#556785" stroke-width="2"/>
+                <path d="M-6 36H3L8 41Q9 44 5 44H-7ZM10 38H20L25 42Q26 45 21 45H10Z" fill="#fffdf6" stroke="#253654" stroke-width="1.8"/>
+              </g>
+              <g id="legs-b">
+                <path d="M-17-6Q-22 6-13 11L-4 15 5 38H15L8 7 2-4Z" fill="#263855"/>
+                <path d="M-6-4L13-6Q24 4 13 12L-13 25-19 17 1 5Z" fill="#405474"/>
+                <path d="M5 37H15L22 41Q24 44 19 44H5ZM-18 16L-13 25-22 31Q-25 32-25 27L-24 20Z" fill="#fffcf5" stroke="#243550" stroke-width="1.8"/>
+              </g>
+              <g id="pullover">
+                <path d="M-13 1Q-15-7-15-16L-22-13Q-23-39-11-43L0-46 11-43Q23-39 22-13L15-16 14 1Q0 5-13 1Z" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M-8-44Q-3-29 8-44" fill="none" stroke="#fff" stroke-width="2"/>
+              </g>
+              <g id="pages">
+                <path d="M-16-25Q-6-27 0-21Q6-27 16-25L14-8 0-3-14-8Z" fill="#fff5db" stroke="#2e4057" stroke-width="1.6"/>
+                <path d="M-18-22L0-17 18-22 15-7 0-2-15-7Z" stroke="currentColor" stroke-width="2"/>
+                <path d="M0-17V-3M-13-17L-5-15" fill="none" stroke="#fff6dc" stroke-width="1.8"/>
+                <path d="M8-19V-11L11-14 13-13 14-21Z" fill="#f5bf5a"/>
+                <path d="M-21-17Q-17-20-13-14L-10-9Q-11-5-17-7L-21-10ZM21-17Q17-20 13-14L10-9Q11-5 17-7L21-10Z" fill="#e5a778" stroke="#593e35" stroke-width="1.3"/>
+              </g>
+              <g id="face">
+                <path d="M-10-58Q-10-69 1-69T12-56L10-48Q8-40 2-40Q-7-40-10-52Z" fill="#e9ae81"/>
+                <path d="M-4-51l2 1m7 0 2-1" fill="none" stroke="#382d2b" stroke-width="1.8"/>
+              </g>
+              <g id="short-hair">
+                <use href="#face"/>
+                <path d="M-11-49Q-17-60-10-65Q-6-73 5-70Q16-69 13-54L9-59Q2-55-5-57L-7-50Z" fill="#253147"/>
+              </g>
+              <g id="bun">
+                <circle cx="-10" cy="-66" r="8" fill="#362d35"/>
+                <use href="#face"/>
+                <path d="M-9-46Q-21-63-6-69Q11-75 14-55Q8-54 3-62Q-2-55-8-54Z" fill="#362d35"/>
+              </g>
+              <g id="scarf">
+                <path d="M-17-40Q-15-70-2-70Q13-73 15-47L19-36 3-30-17-37Z" fill="currentColor"/>
+                <use href="#face" transform="translate(1 -4) scale(.92)"/>
+                <path d="M-14-50Q-12-70 0-69T14-51Q6-55 1-61Q-6-55-14-50Z" fill="currentColor"/>
+                <path d="M-9-44Q-4-37 8-36" stroke="#fff" stroke-width="1.5" opacity=".7" fill="none"/>
+              </g>
+              <g id="curly">
+                <use href="#face"/>
+                <path d="M-11-49Q-18-50-15-57Q-20-65-11-67Q-9-74-2-71Q5-77 9-70Q18-71 15-63Q20-56 12-54L9-58Q5-55 1-58Q-4-54-8-56Z" fill="#332d31"/>
+                <path d="M-8-52h7q0 7-6 3Zm11 0h7q0 7-6 3Zm-4 1h4" stroke="#2b303c" stroke-width="1.6" fill="none"/>
+              </g>
+              <g id="reader-a">
+                <use href="#legs-a"/><use href="#pullover"/><use href="#short-hair" transform="rotate(9 0 -44)"/><use href="#pages" transform="translate(1 -2) rotate(-7 0 -15)"/>
+              </g>
+              <g id="reader-b">
+                <use href="#legs-b"/><use href="#pullover"/><use href="#scarf"/><use href="#pages" transform="rotate(6 0 -15)"/>
+              </g>
+              <g id="reader-c">
+                <use href="#legs-b"/><use href="#pullover"/><use href="#bun" transform="rotate(12 0 -45)"/><use href="#pages" transform="translate(1 -5) rotate(-6 0 -15)"/>
+              </g>
+              <g id="reader-d">
+                <use href="#legs-a"/><use href="#pullover"/><use href="#curly" transform="rotate(-7 0 -44)"/><use href="#pages" transform="translate(-1 3) rotate(9 0 -15)"/>
+              </g>
+              <g id="reader-e" transform="scale(-1 1)"><use href="#reader-a"/></g>
+              <g id="reader-f" transform="scale(-1 1)"><use href="#reader-c"/></g>
+              <g id="reader-g" transform="scale(-1 1)"><use href="#reader-b"/></g>
+              <g id="reader-h" transform="scale(-1 1)"><use href="#reader-d"/></g>
+            </defs>
+            <g class="fans" color="#183f82" fill="#3874c7">
+              <use href="#reader-a" x="85" y="184"/>
+              <use href="#reader-c" x="142" y="165"/>
+              <use href="#reader-g" x="199" y="151"/>
+              <use href="#reader-b" x="256" y="140"/>
+              <use href="#reader-d" x="313" y="132"/>
+              <use href="#reader-h" x="370" y="129"/>
+              <use href="#reader-f" x="430" y="129"/>
+              <use href="#reader-a" x="487" y="132"/>
+              <use href="#reader-g" x="544" y="140"/>
+              <use href="#reader-e" x="601" y="151"/>
+              <use href="#reader-c" x="658" y="165"/>
+              <use href="#reader-e" x="715" y="184"/>
+              <use href="#reader-b" x="42" y="306"/>
+              <use href="#reader-d" x="106" y="281"/>
+              <use href="#reader-a" x="170" y="271"/>
+              <use href="#reader-f" x="630" y="271"/>
+              <use href="#reader-h" x="694" y="281"/>
+              <use href="#reader-g" x="758" y="306"/>
+              <use href="#reader-g" x="75" y="408"/>
+              <use href="#reader-a" x="125" y="422"/>
+              <use href="#reader-d" x="175" y="434"/>
+              <use href="#reader-b" x="225" y="443"/>
+              <use href="#reader-c" x="275" y="451"/>
+              <use href="#reader-e" x="325" y="455"/>
+              <use href="#reader-h" x="375" y="458"/>
+              <use href="#reader-f" x="425" y="458"/>
+              <use href="#reader-d" x="475" y="455"/>
+            </g>
+            <g class="others" color="#697584" fill="#ffffff">
+              <use href="#reader-c" x="525" y="451"/>
+              <use href="#reader-g" x="575" y="443"/>
+              <use href="#reader-a" x="625" y="434"/>
+              <use href="#reader-e" x="675" y="422"/>
+              <use href="#reader-b" x="725" y="408"/>
+            </g>
+          </svg>
+          <div class="finding">
+            <strong class="percentage">84,38<span>%</span></strong>
+            <p><b>27 dari 32 responden</b> menyukai buku fiksi.</p>
+          </div>
         </div>
-        <svg class="readers" id="pembaca" role="img" viewBox="0 0 400 200" aria-labelledby="pictogram-title">
-          <title id="pictogram-title">Satu ikon mewakili satu responden. Ada 27 penyuka fiksi dan 5 responden lainnya.</title>
-          <defs>
-            <!-- Each original drawing occupies one 50 by 50 cell. -->
-            <g id="penyuka" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="25" cy="10.5" r="8" fill="#233e83"/>
-              <path d="M10 30Q11 20 20 20Q25 23 30 20Q39 20 40 30Z" fill="#233e83"/>
-              <path d="M25 28Q18 22 7 21L6 25H4L7 43Q17 42 25 47Q33 42 43 43L46 25H44L43 21Q32 22 25 28Z" fill="#fff" stroke="#233e83" stroke-width="1.6"/>
-              <path d="M4 25Q17 25 25 31Q33 25 46 25L43 43Q33 42 25 47Q17 42 7 43Z" fill="#486fd0" stroke="#233e83" stroke-width="1.5"/>
-              <path d="M25 31V46" stroke="#fff" stroke-width="1.5"/>
-              <path d="M35 27L34 36L37 34L39 36L40 26Z" fill="#ffdb83"/>
-              <path d="M11 31L18 32.5M12 35L16 36" stroke="#d9e6ff" stroke-width="1.5"/>
-              <path d="M4 33L6 36M46 33L44 36" stroke="#233e83" stroke-width="5"/>
-            </g>
-            <g id="lainnya" fill="#fff" stroke="#788292" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
-              <circle cx="25" cy="10.5" r="7.5"/>
-              <path d="M11 27Q13 20 20 20Q25 22 30 20Q37 20 39 27"/>
-              <path d="M25 28Q18 22 7 21L6 25H4L7 43Q17 42 25 47Q33 42 43 43L46 25H44L43 21Q32 22 25 28Z"/>
-              <path d="M4 25Q17 25 25 31Q33 25 46 25M25 31V46" fill="none"/>
-            </g>
-          </defs>
-          <g class="fans">
-            <use href="#penyuka"/><use href="#penyuka" x="50"/><use href="#penyuka" x="100"/><use href="#penyuka" x="150"/>
-            <use href="#penyuka" x="200"/><use href="#penyuka" x="250"/><use href="#penyuka" x="300"/><use href="#penyuka" x="350"/>
-            <use href="#penyuka" y="50"/><use href="#penyuka" x="50" y="50"/><use href="#penyuka" x="100" y="50"/><use href="#penyuka" x="150" y="50"/>
-            <use href="#penyuka" x="200" y="50"/><use href="#penyuka" x="250" y="50"/><use href="#penyuka" x="300" y="50"/><use href="#penyuka" x="350" y="50"/>
-            <use href="#penyuka" y="100"/><use href="#penyuka" x="50" y="100"/><use href="#penyuka" x="100" y="100"/><use href="#penyuka" x="150" y="100"/>
-            <use href="#penyuka" x="200" y="100"/><use href="#penyuka" x="250" y="100"/><use href="#penyuka" x="300" y="100"/><use href="#penyuka" x="350" y="100"/>
-            <use href="#penyuka" y="150"/><use href="#penyuka" x="50" y="150"/><use href="#penyuka" x="100" y="150"/>
-          </g>
-          <g class="others">
-            <use href="#lainnya" x="150" y="150"/><use href="#lainnya" x="200" y="150"/><use href="#lainnya" x="250" y="150"/>
-            <use href="#lainnya" x="300" y="150"/><use href="#lainnya" x="350" y="150"/>
-          </g>
-        </svg>
         <figcaption class="key">
           <button type="button" data-group="fans" aria-controls="pembaca" aria-pressed="false" disabled>
-            <svg aria-hidden="true" viewBox="0 0 50 50"><use href="#penyuka"/></svg>
+            <i aria-hidden="true"></i>
             <span>Penyuka fiksi</span><span><b>27</b> orang</span>
           </button>
           <button type="button" data-group="others" aria-controls="pembaca" aria-pressed="false" disabled>
-            <svg aria-hidden="true" viewBox="0 0 50 50"><use href="#lainnya"/></svg>
+            <i aria-hidden="true"></i>
             <span>Responden lainnya</span><span><b>5</b> orang</span>
           </button>
         </figcaption>
@@ -73,7 +141,7 @@
 
       <section class="authors" aria-labelledby="authors-title">
         <h2 id="authors-title">Penulis favorit responden</h2>
-        <p class="insight">Di antara delapan penulis berikut, Tere Liye paling banyak dipilih.</p>
+        <p class="insight">Persentase Tere Liye hampir dua kali persentase J.K. Rowling.</p>
         <div class="comparison">
         <table aria-labelledby="authors-title" aria-describedby="note">
           <tbody>
@@ -92,8 +160,8 @@
     </div>
 
     <footer>
-      <p><strong>Metodologi:</strong> Responden dipilih berdasarkan kesediaan berpartisipasi. Survei deskriptif ini memberikan gambaran awal tentang preferensi membaca responden dan tidak mewakili populasi secara keseluruhan.</p>
-      <p id="note"><strong>Catatan:</strong> Persentase penulis disajikan sesuai hasil survei. Data yang tersedia tidak mencantumkan dasar penghitungannya.</p>
+      <p><strong>Metodologi:</strong> Sebanyak 32 orang di Jakarta mengikuti survei ini secara sukarela. Hasilnya tidak mewakili populasi secara keseluruhan.</p>
+      <p id="note"><strong>Catatan:</strong> Survei tidak mencantumkan dasar penghitungan persentase penulis.</p>
     </footer>
   </main>
   <script src="design/legend.js"></script>
