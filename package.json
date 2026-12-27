@@ -1,0 +1,11 @@
+{
+  "name": "preferensi-buku",
+  "private": true,
+  "scripts": {
+    "export": "node tools/export.mjs",
+    "test": "node tests/graphic.mjs && node tests/embed.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.1"
+  }
+}
