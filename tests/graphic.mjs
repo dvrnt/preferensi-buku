@@ -105,6 +105,12 @@ try {
     } else {
       assert.ok(geometry.centered, `${width}px: finding centered in the library`);
     }
+    if (width === 390) {
+      const article = await page.locator('.page').boundingBox();
+      const image = await readFile(file('exports/buku-favorit-ponsel.png'));
+      assert.deepEqual([image.readUInt32BE(16), image.readUInt32BE(20)],
+        [width * 3, Math.ceil(article.height) * 3], 'mobile PNG includes the full article at 3×');
+    }
     const [first] = geometry.rows;
     geometry.rows.forEach((row, i) => {
       const value = parseFloat(authors[i][1].replace(',', '.'));

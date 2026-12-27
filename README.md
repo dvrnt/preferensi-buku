@@ -11,7 +11,10 @@ Buka `index.html` langsung, atau jalankan `npm start` lalu buka **http://127.0.0
 <script src="https://example.com/preferensi-buku/embed.js"></script>
 ```
 
-Grafik mengikuti lebar kolom artikel. Tinggi iframe menyesuaikan otomatis setelah fon dimuat, lebar berubah, atau perangkat diputar. Jika CMS melarang skrip, gunakan `exports/buku-favorit.png` atau `exports/buku-favorit.svg` (1080 × 1350). SVG memuat teks yang dapat disunting dan fon tertanam.
+Grafik mengikuti lebar kolom artikel. Tinggi iframe menyesuaikan otomatis setelah fon dimuat, lebar berubah, atau perangkat diputar. Jika CMS melarang skrip, tersedia dua tata letak statis:
+
+- `exports/buku-favorit-ponsel.png` untuk kolom ponsel, diambil dari tampilan 390 piksel dengan resolusi 3×.
+- `exports/buku-favorit.png` atau `exports/buku-favorit.svg` untuk format 4:5 (1080 × 1350). SVG memuat teks yang dapat disunting dan fon tertanam.
 
 Ketuk **Penyuka fiksi** atau **Responden lainnya** untuk menyorot kelompok yang dipilih. Ketuk sekali lagi atau tekan `Esc` untuk melihat semua responden. Angka dan keterangan tetap terbaca tanpa interaksi.
 

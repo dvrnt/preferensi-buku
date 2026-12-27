@@ -121,6 +121,15 @@ try {
   if (overflow.length) throw Error(`Text exceeds the export margin: ${overflow.join(', ')}`);
   await page.screenshot({ path: 'exports/buku-favorit.png' });
   console.log('Exported 1080 × 1350: exports/buku-favorit.svg and exports/buku-favorit.png');
+
+  // Capture the responsive article itself, including its methodology and notes.
+  const phone = await browser.newPage({
+    viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true,
+  });
+  await phone.goto(new URL('index.html', root).href);
+  await phone.evaluate(() => document.fonts.ready);
+  await phone.locator('.page').screenshot({ path: 'exports/buku-favorit-ponsel.png' });
+  console.log('Exported 390px article at 3×: exports/buku-favorit-ponsel.png');
 } finally {
   await browser.close();
 }
