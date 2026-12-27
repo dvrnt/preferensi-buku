@@ -20,66 +20,63 @@
 :root {
   color-scheme: light;
   --paper: #fff;
-  --ink: #292929;
-  --muted: #575757;
+  --page: #f4f4f4;
+  --ink: #202020;
+  --muted: #595959;
   --rule: #d9d9d9;
   --outline: #788292;
   --blue: #486fd0;
-  --deep: #284792;
+  --deep: #233e83;
   --foil: #ffdb83;
-  --highlight: #f2f6ff;
+  --highlight: #edf3ff;
+  --shadow: 0 12px 40px rgb(0 0 0 / 8%);
   --font: "PT Sans", Arial, sans-serif;
   --display: "Lora", Georgia, "Times New Roman", serif;
-  --title: clamp(1.55rem, 3.4vw, 2.2rem);
-  --figure: clamp(3rem, 7vw, 4.25rem);
-  --section: 1.25rem;
-  --copy: 1rem;
-  --row: .96rem;
-  --deck: .92rem;
-  --note: .825rem;
+  --title: clamp(1.375rem, 4vw, 1.625rem);
+  --title-spacing: -.02em;
+  --figure: min(12vw, 5.4rem);
+  --figure-spacing: -.045em;
+  --unit-size: .66em;
+  --unit-lift: .34em;
+  --unit-gap: .06em;
+  --section: clamp(1.25rem, 3.3vw, 1.375rem);
+  --copy: clamp(1.0625rem, 2.7vw, 1.125rem);
+  --row: clamp(.9375rem, 3.7vw, 1.0625rem);
+  --note: clamp(.9375rem, 2.4vw, 1rem);
   --tight: 1.15;
-  --normal: 1.35;
-  --reading: 1.45;
-
-  --page-width: 62rem;
-  --art-width: 7.5rem;
-  --shelf-width: 24rem;
-  --gutter: 24px;
-  --block: 28px;
-  --gap: clamp(32px, 5vw, 56px);
+  --normal: 1.3;
+  --reading: 1.4;
+  --page-width: 45rem;
+  --art-width: clamp(4.5rem, 15vw, 6.25rem);
+  --gutter: clamp(16px, 3.5vw, 25px);
+  --block: clamp(20px, 4vw, 28px);
   --xs: 4px;
-  --sm: 6px;
+  --sm: 8px;
   --md: 12px;
-  --lg: 20px;
+  --lg: 16px;
   --rule-size: 1px;
+  --stroke: 2px;
+  --corner: 10px;
+  --icon: 28px;
+  --key-height: 3.25rem;
   --book-radius: 2px;
-  --book-width: 10px;
-  --book-height: 17px;
-  --row-height: 2.32rem;
-  --spine-height: 1.2rem;
+  --row-height: 2.75rem;
+  --spine-height: 1.1rem;
   --binding-width: 5px;
   --binding-inset: 5px;
-  --name-width: 9.15em;
-  --value-width: 3.45em;
+  --name-width: 9.6em;
+  --value-width: 4.15em;
+  --fade: .2;
+  --transition: .15s ease;
 }
 
-@media (max-width: 46em) {
+@media (max-width: 36em) {
   :root {
-    --block: 22px;
-    --gutter: 16px;
-    --art-width: 5rem;
-    --row-height: 2.12rem;
-    --spine-height: 1.05rem;
-    --row: .92rem;
-    --deck: .875rem;
-  }
-}
-
-@media (max-width: 24em) {
-  :root {
-    --gutter: 14px;
-    --copy: .94rem;
-    --row: .875rem;
+    --figure: min(23vw, 6.5rem);
+    --key-height: 2.875rem;
+    --icon: 25px;
+    --row-height: 2.6rem;
+    --spine-height: 1rem;
     --binding-inset: 3px;
     --binding-width: 4px;
   }

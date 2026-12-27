@@ -21,21 +21,60 @@
     <div class="charts">
       <figure class="fiction" aria-label="Kesukaan terhadap buku fiksi">
         <div class="finding">
-          <strong class="percentage">84,38%</strong>
+          <strong class="percentage">84,38<span>%</span></strong>
           <p><b>27 dari 32 responden</b> menyukai buku fiksi.</p>
         </div>
-        <div class="pictogram">
-          <img class="shelves" src="art/rak-buku.svg" width="430" height="184" alt="Setiap buku mewakili satu responden. Dari 32 buku, 27 berwarna dan 5 bergaris luar.">
-          <div class="key">
-            <span><i class="book" aria-hidden="true"></i>Menyukai fiksi</span>
-            <span><i class="book outline" aria-hidden="true"></i>Responden lainnya</span>
-          </div>
-        </div>
+        <svg class="readers" id="pembaca" role="img" viewBox="0 0 400 200" aria-labelledby="pictogram-title">
+          <title id="pictogram-title">Satu ikon mewakili satu responden. Ada 27 penyuka fiksi dan 5 responden lainnya.</title>
+          <defs>
+            <!-- Each original drawing occupies one 50 by 50 cell. -->
+            <g id="penyuka" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="25" cy="10.5" r="8" fill="#233e83"/>
+              <path d="M10 30Q11 20 20 20Q25 23 30 20Q39 20 40 30Z" fill="#233e83"/>
+              <path d="M25 28Q18 22 7 21L6 25H4L7 43Q17 42 25 47Q33 42 43 43L46 25H44L43 21Q32 22 25 28Z" fill="#fff" stroke="#233e83" stroke-width="1.6"/>
+              <path d="M4 25Q17 25 25 31Q33 25 46 25L43 43Q33 42 25 47Q17 42 7 43Z" fill="#486fd0" stroke="#233e83" stroke-width="1.5"/>
+              <path d="M25 31V46" stroke="#fff" stroke-width="1.5"/>
+              <path d="M35 27L34 36L37 34L39 36L40 26Z" fill="#ffdb83"/>
+              <path d="M11 31L18 32.5M12 35L16 36" stroke="#d9e6ff" stroke-width="1.5"/>
+              <path d="M4 33L6 36M46 33L44 36" stroke="#233e83" stroke-width="5"/>
+            </g>
+            <g id="lainnya" fill="#fff" stroke="#788292" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+              <circle cx="25" cy="10.5" r="7.5"/>
+              <path d="M11 27Q13 20 20 20Q25 22 30 20Q37 20 39 27"/>
+              <path d="M25 28Q18 22 7 21L6 25H4L7 43Q17 42 25 47Q33 42 43 43L46 25H44L43 21Q32 22 25 28Z"/>
+              <path d="M4 25Q17 25 25 31Q33 25 46 25M25 31V46" fill="none"/>
+            </g>
+          </defs>
+          <g class="fans">
+            <use href="#penyuka"/><use href="#penyuka" x="50"/><use href="#penyuka" x="100"/><use href="#penyuka" x="150"/>
+            <use href="#penyuka" x="200"/><use href="#penyuka" x="250"/><use href="#penyuka" x="300"/><use href="#penyuka" x="350"/>
+            <use href="#penyuka" y="50"/><use href="#penyuka" x="50" y="50"/><use href="#penyuka" x="100" y="50"/><use href="#penyuka" x="150" y="50"/>
+            <use href="#penyuka" x="200" y="50"/><use href="#penyuka" x="250" y="50"/><use href="#penyuka" x="300" y="50"/><use href="#penyuka" x="350" y="50"/>
+            <use href="#penyuka" y="100"/><use href="#penyuka" x="50" y="100"/><use href="#penyuka" x="100" y="100"/><use href="#penyuka" x="150" y="100"/>
+            <use href="#penyuka" x="200" y="100"/><use href="#penyuka" x="250" y="100"/><use href="#penyuka" x="300" y="100"/><use href="#penyuka" x="350" y="100"/>
+            <use href="#penyuka" y="150"/><use href="#penyuka" x="50" y="150"/><use href="#penyuka" x="100" y="150"/>
+          </g>
+          <g class="others">
+            <use href="#lainnya" x="150" y="150"/><use href="#lainnya" x="200" y="150"/><use href="#lainnya" x="250" y="150"/>
+            <use href="#lainnya" x="300" y="150"/><use href="#lainnya" x="350" y="150"/>
+          </g>
+        </svg>
+        <figcaption class="key">
+          <button type="button" data-group="fans" aria-controls="pembaca" aria-pressed="false" disabled>
+            <svg aria-hidden="true" viewBox="0 0 50 50"><use href="#penyuka"/></svg>
+            <span>Penyuka fiksi</span><span><b>27</b> orang</span>
+          </button>
+          <button type="button" data-group="others" aria-controls="pembaca" aria-pressed="false" disabled>
+            <svg aria-hidden="true" viewBox="0 0 50 50"><use href="#lainnya"/></svg>
+            <span>Responden lainnya</span><span><b>5</b> orang</span>
+          </button>
+        </figcaption>
       </figure>
 
       <section class="authors" aria-labelledby="authors-title">
         <h2 id="authors-title">Penulis favorit responden</h2>
         <p class="insight">Di antara delapan penulis berikut, Tere Liye paling banyak dipilih.</p>
+        <div class="comparison">
         <table aria-labelledby="authors-title" aria-describedby="note">
           <tbody>
             <tr><th scope="row">Tere Liye</th><td><span class="bar" style="--share: 6.59"></span><b>6,59%</b></td></tr>
@@ -48,6 +87,7 @@
             <tr><th scope="row">Rick Riordan</th><td><span class="bar" style="--share: 2.2"></span><b>2,2%</b></td></tr>
           </tbody>
         </table>
+        </div>
       </section>
     </div>
 
@@ -56,6 +96,7 @@
       <p id="note"><strong>Catatan:</strong> Persentase penulis disajikan sesuai hasil survei. Data yang tersedia tidak mencantumkan dasar penghitungannya.</p>
     </footer>
   </main>
+  <script src="design/legend.js"></script>
   <script src="embed.js" data-page></script>
 </body>
 </html>
