@@ -1,9 +1,8 @@
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
 import { createServer } from 'node:http';
-import { createRequire } from 'node:module';
+import { chromium } from 'playwright';
+import { graphicFiles } from '../tools/preview.mjs';
 
-const { chromium } = createRequire(import.meta.url)('playwright');
 const servers = [];
 async function serve(handler) {
   const server = createServer(handler);
@@ -14,15 +13,7 @@ async function serve(handler) {
 
 const browser = await chromium.launch();
 try {
-  const types = { html: 'text/html', js: 'text/javascript', css: 'text/css', svg: 'image/svg+xml', woff2: 'font/woff2' };
-  const site = await serve(async (req, res) => {
-    const path = new URL(req.url, 'http://localhost').pathname;
-    if (path.startsWith('/books/')) {
-      const file = await readFile(new URL('..' + path.slice(6), import.meta.url)).catch(() => null);
-      if (file) return res.writeHead(200, { 'Content-Type': types[path.split('.').pop()] }).end(file);
-    }
-    res.writeHead(404).end();
-  });
+  const site = await serve(graphicFiles('/books/'));
   const host = await serve((req, res) => res.end(`<!doctype html><article style="width:320px"><script src="${site}/books/embed.js"></script></article>`));
   const page = await browser.newPage();
   await page.goto(host);
@@ -51,6 +42,10 @@ try {
   assert.equal(await page.locator('iframe').count(), 0);
   assert.equal(await page.locator('html').evaluate(el => getComputedStyle(el).overflowY), 'visible');
   assert.ok(await page.locator('.page').isVisible());
+
+  const local = await browser.newPage();
+  await local.setContent(`<article><script src="${site}/books/embed.js"></script></article>`);
+  await local.waitForFunction(() => document.querySelector('iframe')?.clientHeight > 400, null, { timeout: 3000 });
 } finally {
   await browser.close();
   for (const server of servers) server.close();

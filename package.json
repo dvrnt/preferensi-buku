@@ -2,6 +2,7 @@
   "name": "preferensi-buku",
   "private": true,
   "scripts": {
+    "start": "node tools/preview.mjs",
     "export": "node tools/export.mjs",
     "test": "node tests/graphic.mjs && node tests/embed.mjs"
   },

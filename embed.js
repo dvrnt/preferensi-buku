@@ -14,7 +14,8 @@
   }
 
   const url = new URL('index.html', script.src);
-  url.searchParams.set('embed', location.origin);
+  // A local file preview has no target origin. Only the public height is sent.
+  url.searchParams.set('embed', location.origin === 'null' ? '*' : location.origin);
   const frame = document.createElement('iframe');
   frame.title = 'Infografik Buku Favorit Generasi Z';
   frame.style.cssText = 'display:block;width:100%;border:0';

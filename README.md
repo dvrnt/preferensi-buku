@@ -1,0 +1,32 @@
+# Buku Favorit Generasi Z
+
+Buka `index.html` langsung, atau jalankan `npm start` lalu buka **http://127.0.0.1:4173/** di komputer ini. Server pratinjau hanya menerima koneksi lokal. Grafik, teks, dan fon tersedia tanpa koneksi internet.
+
+## Pasang di artikel
+
+1. Unggah `index.html`, `embed.js`, dan folder `art/`, `design/`, `fonts/` ke satu direktori di server statis. Pertahankan struktur foldernya.
+2. Sisipkan skrip berikut di antara dua paragraf artikel. Ganti URL contoh dengan alamat publik berkas `embed.js`, bukan alamat localhost.
+
+```html
+<script src="https://example.com/preferensi-buku/embed.js"></script>
+```
+
+Grafik mengikuti lebar kolom artikel. Tinggi iframe menyesuaikan otomatis setelah fon dimuat, lebar berubah, atau perangkat diputar. Jika CMS melarang skrip, gunakan `exports/buku-favorit.png` atau `exports/buku-favorit.svg` (1080 × 1350). SVG memuat teks yang dapat disunting dan fon tertanam.
+
+## Sebelum terbit
+
+- Judul mengikuti naskah. Konfirmasikan usia responden untuk memastikan sebutan Generasi Z. Survei sukarela di Jakarta ini tidak mewakili seluruh populasi.
+- Angka 84,38% sesuai dengan 27 dari 32 responden. Delapan nama mengikuti daftar terakhir yang diberikan. Persentase penulis tidak dinormalisasi dan tidak dikonversi ke jumlah orang. Konfirmasikan dasar persentase itu kepada penyusun survei sebelum mengganti catatan di kaki grafik.
+
+## Penyuntingan dan pemeriksaan
+
+Ubah naskah dan tabel di `index.html`. Untuk tiap baris, samakan `--share` dengan nilai yang ditampilkan. Gunakan titik desimal untuk CSS dan koma untuk teks. Jika nilai terbesar berubah, sesuaikan `--maximum` di `design/kit.css`. Ilustrasi ada di `art/`. Perbarui acuan uji jika datanya dikoreksi.
+
+Hanya pengujian dan pembuatan ulang ekspor yang memerlukan Playwright:
+
+```sh
+npm ci
+npx playwright install chromium
+npm run export
+npm test
+```
