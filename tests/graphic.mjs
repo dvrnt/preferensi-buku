@@ -27,9 +27,12 @@ try {
   assert.ok(await page.evaluate(() => [...document.images].every(i => i.naturalWidth > 0)));
   assert.deepEqual(await page.evaluate(() => [...document.fonts].map(f => f.status)), ['loaded', 'loaded', 'loaded']);
 
-  const widths = [280, 320, 360, 384, 390, 430, 511, 512, 576, 577, 620, 736, 737, 768, 992, 1440];
+  const widths = [280, 304, 305, 320, 360, 375, 377, 384, 390, 412, 430, 511, 512, 576, 577, 620, 736, 737, 768, 992, 1440];
+  const phoneHeights = { 280: 568, 320: 568, 360: 640, 375: 667, 390: 844, 412: 915, 430: 932 };
   for (const width of widths) {
-    await page.setViewportSize({ width, height: 800 });
+    const height = phoneHeights[width] ?? 800;
+    await page.setViewportSize({ width, height });
+    await page.locator('.room').evaluate(image => image.decode());
     const geometry = await page.evaluate(() => {
       const box = selector => document.querySelector(selector).getBoundingClientRect();
       const rows = [...document.querySelectorAll('tr')].map(row => {
@@ -52,6 +55,7 @@ try {
         return range.getBoundingClientRect();
       };
       const number = text('.percentage'), caption = text('.finding p');
+      const keys = [...document.querySelectorAll('.key button')].map(button => button.getBoundingClientRect());
       const centered = [number, caption].every(rect => rect.width > 0 &&
         Math.abs(rect.left + rect.right - room.left - room.right) <= 2);
       // Range boxes include whitespace above the digits. Measure glyph ink
@@ -76,7 +80,13 @@ try {
       return { width: document.documentElement.scrollWidth, rows, clear,
         aligned: ['left', 'right', 'top', 'bottom'].every(edge => Math.abs(room[edge] - readers[edge]) < 1),
         count: bounds.length, unique: new Set(positions).size,
-        visible: bounds.every(mark => mark.width > 0 && mark.height > 0),
+        visible: bounds.every(mark => mark.width > 0 && mark.height > 0 && mark.left >= room.left &&
+          mark.right <= room.right && mark.top >= room.top && mark.bottom <= room.bottom),
+        separate: box('.finding').bottom <= room.top && number.right < caption.left,
+        compact: room.height <= room.width * .36 &&
+          bounds.filter(mark => mark.y + mark.height / 2 < room.y + room.height / 2).length === 16,
+        touchKeys: keys[0].right < keys[1].left && keys.every(key => key.height >= 44),
+        chartBottom: box('table').bottom,
         centered: centered && number.top < room.top + room.height / 2 &&
           caption.bottom > room.top + room.height / 2 &&
           Math.abs(number.top + caption.bottom - room.top - room.bottom) < room.height * 0.1 };
@@ -84,8 +94,16 @@ try {
     assert.equal(geometry.width, width);
     assert.equal(geometry.count, 32, `${width}px: reader count`);
     assert.equal(geometry.unique, 32, `${width}px: unique positions`);
-    for (const check of ['aligned', 'visible', 'centered', 'clear']) {
+    for (const check of ['aligned', 'visible', 'clear']) {
       assert.ok(geometry[check], `${width}px: library ${check}`);
+    }
+    if (width <= 576) {
+      assert.ok(geometry.separate, `${width}px: number and caption must sit above the library`);
+      assert.ok(geometry.compact, `${width}px: two compact benches of 16 readers`);
+      assert.ok(geometry.touchKeys, `${width}px: keep both touch targets on one line`);
+      assert.ok(geometry.chartBottom <= height, `${width}×${height}: last author ends at ${geometry.chartBottom}px`);
+    } else {
+      assert.ok(geometry.centered, `${width}px: finding centered in the library`);
     }
     const [first] = geometry.rows;
     geometry.rows.forEach((row, i) => {
@@ -95,7 +113,7 @@ try {
       assert.ok(Math.abs(row.length - first.length * value / 6.59) < 0.05);
     });
   }
-  console.log(`Verified survey, native table, offline fonts and bar geometry at ${widths.length} widths.`);
+  console.log(`Verified survey, offline fonts, reader layouts and chart fit at ${widths.length} widths.`);
 
   const live = await browser.newPage({ javaScriptEnabled: true, hasTouch: true, reducedMotion: 'reduce' });
   await live.goto(file('index.html').href);
@@ -112,6 +130,8 @@ try {
   await checkLegend('fans', '');
   await live.mouse.move(0, 0);
   await checkLegend('');
+  await live.setViewportSize({ width: 320, height: 568 });
+  await live.locator('.room').evaluate(image => image.decode());
   await others.tap();
   await checkLegend('others');
   await others.tap();

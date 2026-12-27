@@ -23,6 +23,7 @@ try {
   for (const width of [320, 620, 980, 320]) {
     await page.locator('article').evaluate((el, w) => el.style.width = `${w}px`, width);
     await frame.waitForFunction(w => innerWidth === w &&
+      document.querySelector('.room').naturalHeight === (w <= 576 ? 278 : 520) &&
       innerHeight === Math.ceil(document.querySelector('.page').getBoundingClientRect().height) &&
       document.documentElement.scrollHeight === innerHeight && document.documentElement.scrollWidth === w,
     width, { timeout: 3000 });

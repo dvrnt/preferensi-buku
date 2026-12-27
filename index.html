@@ -12,14 +12,17 @@
   <main class="page">
     <header class="masthead">
       <h1>Buku Favorit Generasi Z</h1>
-      <p class="deck">Survei terhadap 32 responden di Jakarta, <time datetime="2026-12-15">15 Desember 2026</time>.</p>
+      <p class="deck">Survei <span>terhadap 32 responden </span>di Jakarta, <time datetime="2026-12-15">15 Desember 2026</time>.</p>
     </header>
 
     <div class="charts">
       <figure class="fiction" aria-label="Kesukaan terhadap buku fiksi">
         <div class="scene">
-          <img class="room" src="art/ruang-baca.svg" width="800" height="520" alt="">
-          <svg class="readers" id="pembaca" role="img" viewBox="0 0 800 520" aria-labelledby="pictogram-title" stroke-linecap="round" stroke-linejoin="round">
+          <picture>
+            <source media="screen and (max-width: 36em)" srcset="art/ruang-baca-ponsel.svg" width="800" height="278">
+            <img class="room" src="art/ruang-baca.svg" width="800" height="520" alt="">
+          </picture>
+          <svg class="readers" id="pembaca" role="img" viewBox="0 0 800 520" preserveAspectRatio="xMidYMin slice" aria-labelledby="pictogram-title" stroke-linecap="round" stroke-linejoin="round">
             <title id="pictogram-title">Setiap pembaca di bangku perpustakaan mewakili satu responden. Sebanyak 27 pembaca berbaju biru menyukai fiksi dan 5 lainnya berbaju putih.</title>
             <defs>
               <!-- Coordinates are relative to the seat. The shirt and book inherit the group color. -->
@@ -85,41 +88,42 @@
               <g id="reader-g" transform="scale(-1 1)"><use href="#reader-b"/></g>
               <g id="reader-h" transform="scale(-1 1)"><use href="#reader-d"/></g>
             </defs>
+            <!-- The transform seats each reader in the round room. The seat variable places the same reader on a mobile bench. -->
             <g class="fans" color="#183f82" fill="#3874c7">
-              <use href="#reader-e" x="85" y="181"/>
-              <use href="#reader-c" x="142" y="165"/>
-              <use href="#reader-g" x="199" y="151"/>
-              <use href="#reader-b" x="256" y="140"/>
-              <use href="#reader-d" x="313" y="132"/>
-              <use href="#reader-h" x="370" y="129"/>
-              <use href="#reader-f" x="430" y="129"/>
-              <use href="#reader-a" x="487" y="132"/>
-              <use href="#reader-g" x="544" y="140"/>
-              <use href="#reader-e" x="601" y="151"/>
-              <use href="#reader-c" x="658" y="165"/>
-              <use href="#reader-a" x="715" y="181"/>
-              <use href="#reader-b" x="37" y="304"/>
-              <use href="#reader-d" x="111" y="290"/>
-              <use href="#reader-a" x="172" y="275"/>
-              <use href="#reader-f" x="628" y="275"/>
-              <use href="#reader-h" x="689" y="290"/>
-              <use href="#reader-g" x="763" y="304"/>
-              <use href="#reader-g" x="75" y="411"/>
-              <use href="#reader-a" x="125" y="422"/>
-              <use href="#reader-d" x="175" y="434"/>
-              <use href="#reader-b" x="225" y="443"/>
-              <use href="#reader-c" x="275" y="451"/>
-              <use href="#reader-e" x="325" y="455"/>
-              <use href="#reader-h" x="375" y="458"/>
-              <use href="#reader-f" x="425" y="458"/>
-              <use href="#reader-d" x="475" y="455"/>
+              <use href="#reader-e" transform="translate(85 181)" style="--seat: 40px, 116px"/>
+              <use href="#reader-c" transform="translate(142 165)" style="--seat: 88px, 111px"/>
+              <use href="#reader-g" transform="translate(199 151)" style="--seat: 136px, 107px"/>
+              <use href="#reader-b" transform="translate(256 140)" style="--seat: 184px, 103px"/>
+              <use href="#reader-d" transform="translate(313 132)" style="--seat: 232px, 100px"/>
+              <use href="#reader-h" transform="translate(370 129)" style="--seat: 280px, 98px"/>
+              <use href="#reader-f" transform="translate(430 129)" style="--seat: 328px, 97px"/>
+              <use href="#reader-a" transform="translate(487 132)" style="--seat: 376px, 96px"/>
+              <use href="#reader-g" transform="translate(544 140)" style="--seat: 424px, 96px"/>
+              <use href="#reader-e" transform="translate(601 151)" style="--seat: 472px, 97px"/>
+              <use href="#reader-c" transform="translate(658 165)" style="--seat: 520px, 98px"/>
+              <use href="#reader-a" transform="translate(715 181)" style="--seat: 568px, 100px"/>
+              <use href="#reader-b" transform="translate(37 304)" style="--seat: 616px, 103px"/>
+              <use href="#reader-d" transform="translate(111 290)" style="--seat: 664px, 107px"/>
+              <use href="#reader-a" transform="translate(172 275)" style="--seat: 712px, 111px"/>
+              <use href="#reader-f" transform="translate(628 275)" style="--seat: 760px, 116px"/>
+              <use href="#reader-h" transform="translate(689 290)" style="--seat: 40px, 227px"/>
+              <use href="#reader-g" transform="translate(763 304)" style="--seat: 88px, 228px"/>
+              <use href="#reader-g" transform="translate(75 411)" style="--seat: 136px, 229px"/>
+              <use href="#reader-a" transform="translate(125 422)" style="--seat: 184px, 230px"/>
+              <use href="#reader-d" transform="translate(175 434)" style="--seat: 232px, 231px"/>
+              <use href="#reader-b" transform="translate(225 443)" style="--seat: 280px, 232px"/>
+              <use href="#reader-c" transform="translate(275 451)" style="--seat: 328px, 232px"/>
+              <use href="#reader-e" transform="translate(325 455)" style="--seat: 376px, 232px"/>
+              <use href="#reader-h" transform="translate(375 458)" style="--seat: 424px, 232px"/>
+              <use href="#reader-f" transform="translate(425 458)" style="--seat: 472px, 232px"/>
+              <use href="#reader-d" transform="translate(475 455)" style="--seat: 520px, 232px"/>
             </g>
             <g class="others" color="#697584" fill="#ffffff">
-              <use href="#reader-c" x="525" y="451"/>
-              <use href="#reader-g" x="575" y="443"/>
-              <use href="#reader-a" x="625" y="434"/>
-              <use href="#reader-e" x="675" y="422"/>
-              <use href="#reader-b" x="725" y="411"/>
+              <use href="#reader-c" transform="translate(525 451)" style="--seat: 568px, 231px"/>
+              <use href="#reader-g" transform="translate(575 443)" style="--seat: 616px, 230px"/>
+              <use href="#reader-a" transform="translate(625 434)" style="--seat: 664px, 229px"/>
+              <use href="#reader-e" transform="translate(675 422)" style="--seat: 712px, 228px"/>
+              <use href="#reader-b" transform="translate(725 411)" style="--seat: 760px, 227px"/>
             </g>
           </svg>
           <div class="finding">
@@ -141,7 +145,7 @@
 
       <section class="authors" aria-labelledby="authors-title">
         <h2 id="authors-title">Penulis favorit responden</h2>
-        <p class="insight">Dari delapan penulis ini, Tere Liye paling banyak dipilih (6,59%).</p>
+        <p class="insight">Tere Liye memimpin daftar ini (6,59%).</p>
         <table aria-labelledby="authors-title" aria-describedby="note">
           <tbody>
             <tr><th scope="row">Tere Liye</th><td><span class="bar" style="--share: 6.59"></span><b>6,59%</b></td></tr>

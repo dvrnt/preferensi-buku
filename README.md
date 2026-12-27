@@ -22,7 +22,9 @@ Ketuk **Penyuka fiksi** atau **Responden lainnya** untuk menyorot kelompok yang 
 
 ## Penyuntingan dan pemeriksaan
 
-Ubah naskah dan tabel di `index.html`. Untuk tiap baris, samakan `--share` dengan nilai yang ditampilkan. Gunakan titik desimal untuk CSS dan koma untuk teks. Jika nilai terbesar berubah, sesuaikan `--maximum` di `design/kit.css`. Ilustrasi asli terdiri dari ruang perpustakaan di `art/ruang-baca.svg` dan pembaca di SVG `#pembaca` dalam `index.html`. Kedua lapisan memakai bidang 800 × 520. Tiap `<use>` langsung di kelompok `.fans` dan `.others` mewakili satu responden. Perbarui acuan uji jika datanya dikoreksi.
+Ubah naskah dan tabel di `index.html`. Untuk tiap baris, samakan `--share` dengan nilai yang ditampilkan. Gunakan titik desimal untuk CSS dan koma untuk teks. Jika nilai terbesar berubah, sesuaikan `--maximum` di `design/kit.css`.
+
+Di SVG `#pembaca`, setiap `<use>` langsung di kelompok `.fans` dan `.others` mewakili satu responden. Atribut `transform` mengatur posisi pada `art/ruang-baca.svg` (800 × 520). Variabel `--seat` menempatkan orang yang sama pada `art/ruang-baca-ponsel.svg` (800 × 278). Jika ukuran latar berubah, sesuaikan `--room-ratio` di `design/tokens.css` dan dimensi di `<picture>`. Perbarui acuan uji jika datanya dikoreksi.
 
 Hanya pengujian dan pembuatan ulang ekspor yang memerlukan Playwright:
 

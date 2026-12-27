@@ -23,7 +23,8 @@ h2 { font-size: var(--section); line-height: var(--tight); }
 time { white-space: nowrap; }
 .charts { display: grid; gap: var(--block); margin-block: var(--lg) var(--block); }
 .scene { position: relative; container-type: inline-size; }
-.room { display: block; width: 100%; height: auto; }
+/* Reserve the new layout immediately when the picture source changes. */
+.room { display: block; width: 100%; height: auto; aspect-ratio: var(--room-ratio); }
 .readers { position: absolute; inset: 0; width: 100%; height: 100%; }
 .finding {
   position: absolute;
@@ -144,24 +145,51 @@ footer {
 }
 footer p + p { margin-top: var(--sm); }
 
-@media (max-width: 36em) {
-  .scene { margin-inline: calc(-1 * var(--sm)); }
-  .key { gap: var(--sm); }
+@media screen and (max-width: 36em) {
+  .deck, .insight { margin-top: var(--xs); font-size: var(--note); }
+  .deck span { display: none; }
+  .charts { margin-top: var(--sm); }
+  .scene {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: var(--xs);
+  }
+  .finding {
+    grid-area: 1 / 1;
+    position: static;
+    transform: none;
+    width: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--block);
+    text-align: left;
+  }
+  /* Both SVG layers occupy the shorter room, below the number. */
+  .scene picture, .readers { grid-area: 2 / 1; }
+  .readers > g > use { transform: translate(var(--seat)) scale(var(--seat-scale)); }
+  .key { gap: var(--sm); margin-top: var(--xs); }
   .key button {
     grid-template-columns: auto 1fr;
-    gap: var(--xs) var(--sm);
-    padding-inline: var(--sm);
+    gap: 0 var(--sm);
+    padding: var(--xs) var(--sm);
     font-size: var(--key-label);
   }
-  .key span:last-child { grid-column: 2; }
+  .key svg { grid-row: span 2; }
   .key b { font-size: var(--copy); }
+  .authors { padding-top: 0; border-top: none; }
+  table { margin-top: var(--xs); }
+  footer { padding-top: var(--md); }
 }
-@media (max-width: 23.5em) {
-  .key { grid-template-columns: minmax(0, 1fr); }
-  .key button { grid-template-columns: auto 1fr auto; }
-  .key span:last-child { grid-column: auto; }
+@media screen and (max-width: 23.5em) {
+  .key { grid-template-columns: auto auto; }
+  .key button { gap: 0 var(--xs); padding-inline: var(--xs); }
 }
-@media (max-width: 18.5em) {
+@media screen and (max-width: 19em) {
+  .finding { gap: var(--sm); }
+  .key { gap: var(--xs); }
+}
+@media screen and (max-width: 17em) {
   tr { display: grid; padding-block: var(--xs); }
   th, td { width: auto; height: auto; padding-inline: var(--sm); }
   tr + tr td { border: none; }
