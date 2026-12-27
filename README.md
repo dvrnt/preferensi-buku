@@ -13,6 +13,8 @@ Buka `index.html` langsung, atau jalankan `npm start` lalu buka **http://127.0.0
 
 Grafik mengikuti lebar kolom artikel. Tinggi iframe menyesuaikan otomatis setelah fon dimuat, lebar berubah, atau perangkat diputar. Jika CMS melarang skrip, gunakan `exports/buku-favorit.png` atau `exports/buku-favorit.svg` (1080 × 1350). SVG memuat teks yang dapat disunting dan fon tertanam.
 
+Ketuk **Penyuka fiksi** atau **Responden lainnya** untuk menyorot kelompok yang dipilih. Ketuk sekali lagi atau tekan `Esc` untuk melihat semua responden. Angka dan keterangan tetap terbaca tanpa interaksi.
+
 ## Sebelum terbit
 
 - Judul mengikuti naskah. Konfirmasikan usia responden untuk memastikan sebutan Generasi Z. Survei sukarela di Jakarta ini tidak mewakili seluruh populasi.
@@ -20,7 +22,7 @@ Grafik mengikuti lebar kolom artikel. Tinggi iframe menyesuaikan otomatis setela
 
 ## Penyuntingan dan pemeriksaan
 
-Ubah naskah dan tabel di `index.html`. Untuk tiap baris, samakan `--share` dengan nilai yang ditampilkan. Gunakan titik desimal untuk CSS dan koma untuk teks. Jika nilai terbesar berubah, sesuaikan `--maximum` di `design/kit.css`. Ilustrasi ada di `art/`. Perbarui acuan uji jika datanya dikoreksi.
+Ubah naskah dan tabel di `index.html`. Untuk tiap baris, samakan `--share` dengan nilai yang ditampilkan. Gunakan titik desimal untuk CSS dan koma untuk teks. Jika nilai terbesar berubah, sesuaikan `--maximum` di `design/kit.css`. Piktogram pembaca digambar langsung di SVG `#pembaca` dalam `index.html`. Ilustrasi judul ada di `art/buku-terbuka.svg`. Perbarui acuan uji jika datanya dikoreksi.
 
 Hanya pengujian dan pembuatan ulang ekspor yang memerlukan Playwright:
 

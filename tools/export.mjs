@@ -31,7 +31,12 @@ try {
     return {
       title: text('h1'), deck: text('.deck'), statistic: text('.percentage'), count: text('.finding b'),
       caption: document.querySelector('.finding p').lastChild.textContent.trim(),
-      key: [...document.querySelectorAll('.key span')].map(span => span.innerText),
+      readers: new XMLSerializer().serializeToString(document.querySelector('.readers')),
+      key: [...document.querySelectorAll('.key button')].map(button => ({
+        name: button.querySelector('span').innerText,
+        amount: button.querySelector('span:last-child').innerText,
+        icon: button.querySelector('use').getAttribute('href'),
+      })),
       heading: text('h2'), insight: text('.insight'), rows, notes,
       colors: Object.fromEntries(['ink', 'muted', 'paper', 'rule', 'outline', 'blue', 'deep', 'foil'].map(k => [k, color(k)])),
     };
@@ -44,18 +49,23 @@ try {
     fonts = fonts.replace(url, `data:font/woff2;base64,${bytes.toString('base64')}`);
   }
   const licenses = await Promise.all(['Lora', 'PT-Sans'].map(face => read(`fonts/OFL-${face}.txt`)));
-  const art = async (file, x, y, width, height) => (await read(`art/${file}.svg`))
-    .replace('<svg ', `<svg x="${x}" y="${y}" width="${width}" height="${height}" `);
+  const position = (svg, x, y, width, height) => svg.replace('<svg ',
+    `<svg x="${x}" y="${y}" width="${width}" height="${height}" `);
   const c = data.colors;
-  const rule = y => `<path d="M22 ${y}h496" stroke="${c.rule}"/>`;
+  const keys = data.key.map(({ name, amount, icon }, i) => `<g transform="translate(${22 + i * 252} 232)">
+    <rect width="244" height="33" rx="7" stroke="${i ? c.outline : c.blue}" fill="none" stroke-width="1.5"/>
+    <use href="${icon}" transform="translate(9 6) scale(.42)"/>
+    <text x="37" y="21" font-size="13" font-weight="700">${escape(name)}</text>
+    <text x="235" y="21" text-anchor="end" font-size="13">${escape(amount).replace(/^(\d+)/, '<tspan font-size="16" font-weight="700">$1</tspan>')}</text>
+  </g>`);
   const maximum = Math.max(...data.rows.map(row => row.share));
   const bars = data.rows.map(({ name, label, share }, i) => {
-    const width = 315 * share / maximum;
-    return `<g transform="translate(22 ${342 + i * 29})">
+    const width = 292 * share / maximum;
+    return `<g transform="translate(31 ${342 + i * 30})">${i ? `<path d="M-9 -15h496" stroke="${c.rule}"/>` : ''}
       <text y="5">${escape(name)}</text>
-      <rect x="130" y="-8" width="${width}" height="16" rx="2" fill="${c.blue}"/>
-      <path d="M135 -8v16m4 0v-16M${125 + width} -8v16m-4 0v-16" stroke="${c.foil}"/>
-      <text x="${137 + width}" y="5" font-weight="700">${escape(label)}</text>
+      <rect x="130" y="-7" width="${width}" height="14" rx="2" fill="${c.blue}"/>
+      <path d="M135 -7v14m4 0v-14M${125 + width} -7v14m-4 0v-14" stroke="${c.foil}"/>
+      <text x="478" y="5" text-anchor="end" font-weight="700">${escape(label)}</text>
     </g>`;
   });
   let baseline = 590;
@@ -77,30 +87,22 @@ try {
   <g id="judul">
     <text x="22" y="45" font-family="Lora, Georgia, serif" font-weight="700" font-size="29">${escape(data.title)}</text>
     <text x="22" y="67" fill="${c.muted}">${escape(data.deck)}</text>
-    ${await art('buku-terbuka', 436, 19, 82, 50)}
-    ${rule(85)}
+    ${position(await read('art/buku-terbuka.svg'), 436, 19, 82, 50)}
   </g>
   <g id="fiksi">
     <g text-anchor="middle">
-      <text x="116" y="166" font-family="Lora, Georgia, serif" font-weight="700" font-size="48" fill="${c.deep}">${escape(data.statistic)}</text>
-      <text x="116" y="191" font-weight="700">${escape(data.count)}</text>
-      <text x="116" y="210">${escape(data.caption)}</text>
+      <text x="122" y="151" letter-spacing="-2.8" font-weight="700" font-size="66" fill="${c.deep}">${escape(data.statistic).replace('%', '<tspan font-size="43" dx="3" dy="-15">%</tspan>')}</text>
+      <text x="122" y="178" font-weight="700" font-size="15">${escape(data.count)}</text>
+      <text x="122" y="197" font-size="15">${escape(data.caption)}</text>
     </g>
-    ${await art('rak-buku', 223, 104, 295, 126)}
-    <g fill="${c.muted}" font-size="12">
-      <rect x="264" y="240" width="9" height="15" rx="1.5" fill="${c.blue}"/>
-      <text x="279" y="252">${escape(data.key[0])}</text>
-      <rect x="360" y="241" width="8" height="13" rx="1" fill="none" stroke="${c.outline}" stroke-width="1.6"/>
-      <text x="374" y="252">${escape(data.key[1])}</text>
-    </g>
-    ${rule(269)}
+    ${position(data.readers, 238, 83, 280, 140)}
+    ${keys.join('\n')}
   </g>
   <g id="penulis">
     <text x="22" y="297" font-size="19" font-weight="700">${escape(data.heading)}</text>
     <text x="22" y="317" fill="${c.muted}">${escape(data.insight)}</text>
-    <path d="M152 328v231" stroke="${c.rule}"/>
+    <rect x="22" y="327" width="496" height="240" rx="7" stroke="${c.blue}" fill="none" stroke-width="1.5"/>
     ${bars.join('\n')}
-    ${rule(569)}
   </g>
   <g id="catatan" fill="${c.muted}" font-size="12">${notes.join('\n')}</g>
 </svg>\n`;

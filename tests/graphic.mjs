@@ -94,6 +94,10 @@ try {
 
   await page.goto(file('exports/buku-favorit.svg').href);
   assert.equal(await page.locator('parsererror').count(), 0);
+  assert.equal(await page.locator('#pembaca .fans use[href="#penyuka"]').count(), 27);
+  assert.equal(await page.locator('#pembaca .others use[href="#lainnya"]').count(), 5);
+  assert.deepEqual((await page.locator('#fiksi text').allTextContents()).slice(-4),
+    ['Penyuka fiksi', '27 orang', 'Responden lainnya', '5 orang']);
   assert.deepEqual(await page.locator('#penulis g').evaluateAll(groups => groups.map(group =>
     [...group.querySelectorAll('text')].map(text => text.textContent))), authors);
   assert.equal(await page.locator('#fiksi text').first().textContent(), statistic);
