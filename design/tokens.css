@@ -58,7 +58,7 @@
   --rule-size: 1px;
   --stroke: 2px;
   --corner: 7px;
-  --icon: 15px;
+  --icon: 25px;
   --key-height: 3.25rem;
   --book-radius: 2px;
   --row-height: 2.45rem;
@@ -67,14 +67,15 @@
   --binding-inset: 5px;
   --name-width: 9.2em;
   --value-width: 4.15em;
-  --fade: .2;
+  --room-fade: .54;
+  --fade: .15;
   --transition: .15s ease;
 }
 
 @media (max-width: 36em) {
   :root {
     --key-height: 2.875rem;
-    --icon: 14px;
+    --icon: 21px;
     --row-height: 2.3rem;
     --spine-height: .84rem;
     --binding-inset: 3px;

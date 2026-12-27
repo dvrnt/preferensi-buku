@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 540 675" xml:lang="id" font-family="PT Sans, Arial, sans-serif" font-size="14" fill="#202020">
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 540 675" xml:lang="id" font-family="PT Sans, Arial, sans-serif" font-size="14" fill="#202634">
   <title>Buku Favorit Generasi Z</title>
   <metadata>Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name "Lora".
 
@@ -210,135 +210,280 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </style>
   <rect width="540" height="675" fill="#fff"/>
   <g id="judul">
-    <text x="22" y="45" font-family="Lora, Georgia, serif" font-weight="700" font-size="29">Buku Favorit Generasi Z</text>
-    <text x="22" y="67" fill="#595959">Survei terhadap 32 responden di Jakarta, 15 Desember 2026.</text>
-    <svg x="436" y="19" width="82" height="50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 88" fill="none" stroke-linejoin="round" stroke-linecap="round">
-  <title>Buku terbuka</title>
-  <g stroke="#284792" stroke-width="2.2">
-    <path d="M11 27Q44 19 73 44Q99 21 136 26L145 67Q106 65 82 79Q77 86 67 80Q39 65 3 68Z" fill="#486fd0"/>
-    <path d="M15 22Q48 18 74 42Q103 16 132 21L140 61Q108 60 75 76Q44 61 8 63Z" fill="#dbe7fe"/>
-    <path d="M20 14Q49 12 74 39Q97 13 128 13L135 56Q105 54 75 75Q44 56 14 58Z" fill="#fff"/>
-    <path d="M29 6Q60 12 74 37L75 75Q54 51 24 49Z" fill="#edf3ff"/>
-    <path d="M115 4Q90 11 74 37L75 75Q96 51 123 47Z" fill="#fff"/>
-    <path d="M95 59Q101 56 107 54L111 80L104 76L99 83Z" fill="#ffbd50"/>
-  </g>
-  <g stroke="#7899e2" stroke-width="1.5">
-    <path d="M36 19Q52 24 65 38M35 26Q51 31 65 45M34 33Q44 36 52 42M109 18Q94 25 83 40M110 25Q95 32 84 47M111 32Q104 35 96 42"/>
-  </g>
-  <path d="M74 17V5M65 21l-6-9M83 20l6-10" stroke="#ea9b24" stroke-width="2.7"/>
-</svg>
-
+    <text x="22" y="33" font-family="Lora, Georgia, serif" font-weight="700" font-size="24">Buku Favorit Generasi Z</text>
+    <text x="22" y="53" fill="#595959">Survei terhadap 32 responden di Jakarta, 15 Desember 2026.</text>
   </g>
   <g id="fiksi">
-    <g text-anchor="middle">
-      <text x="122" y="151" letter-spacing="-2.8" font-weight="700" font-size="66" fill="#233e83">84,38<tspan font-size="43" dx="3" dy="-15">%</tspan></text>
-      <text x="122" y="178" font-weight="700" font-size="15">27 dari 32 responden</text>
-      <text x="122" y="197" font-size="15">menyukai buku fiksi.</text>
+    <svg x="58" y="61" width="424" height="275.6" fill="black" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" >
+  <title>Ruang baca dengan rak buku dan bangku melengkung</title>
+  <defs>
+    <!-- A section of shelving, repeated along the arc of the back wall. -->
+    <g id="books">
+      <path d="M0 0v-23h7V0m4 0v-27h5V0m6 0v-18h12V0m4 0v-25h6V0m4 0v-21h10V0m19 0v-27h7V0m3 0v-23h5V0" fill="#f6e1b9"/>
+      <path d="M7 0v-20h4V0m10 0v-22h7V0m16 0v-18h5V0m12 0-4-24 8-1 4 25m23 0v-22h8V0" fill="#be7952"/>
+      <path d="M16 0v-24h5V0m12 0v-23h5V0m36 0-5-25-5 1 5 24m14 0v-19h5V0" fill="#759f93"/>
+      <path d="M1-17h5m-5 3h5m17 3h4m26 5h4m2-12h5m15-2h4m10 8h6" fill="none" stroke="#fff6d9" stroke-width="2"/>
     </g>
-    <svg x="238" y="83" width="280" height="140" xmlns="http://www.w3.org/2000/svg" class="readers" id="pembaca" role="img" viewBox="0 0 400 200" aria-labelledby="pictogram-title">
-          <title id="pictogram-title">Satu ikon mewakili satu responden. Ada 27 penyuka fiksi dan 5 responden lainnya.</title>
-          <defs>
-            <!-- Each original drawing occupies one 50 by 50 cell. -->
-            <g id="penyuka" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="25" cy="10.5" r="8" fill="#233e83"/>
-              <path d="M10 30Q11 20 20 20Q25 23 30 20Q39 20 40 30Z" fill="#233e83"/>
-              <path d="M25 28Q18 22 7 21L6 25H4L7 43Q17 42 25 47Q33 42 43 43L46 25H44L43 21Q32 22 25 28Z" fill="#fff" stroke="#233e83" stroke-width="1.6"/>
-              <path d="M4 25Q17 25 25 31Q33 25 46 25L43 43Q33 42 25 47Q17 42 7 43Z" fill="#486fd0" stroke="#233e83" stroke-width="1.5"/>
-              <path d="M25 31V46" stroke="#fff" stroke-width="1.5"/>
-              <path d="M35 27L34 36L37 34L39 36L40 26Z" fill="#ffdb83"/>
-              <path d="M11 31L18 32.5M12 35L16 36" stroke="#d9e6ff" stroke-width="1.5"/>
-              <path d="M4 33L6 36M46 33L44 36" stroke="#233e83" stroke-width="5"/>
-            </g>
-            <g id="lainnya" fill="#fff" stroke="#788292" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
-              <circle cx="25" cy="10.5" r="7.5"/>
-              <path d="M11 27Q13 20 20 20Q25 22 30 20Q37 20 39 27"/>
-              <path d="M25 28Q18 22 7 21L6 25H4L7 43Q17 42 25 47Q33 42 43 43L46 25H44L43 21Q32 22 25 28Z"/>
-              <path d="M4 25Q17 25 25 31Q33 25 46 25M25 31V46" fill="none"/>
-            </g>
-          </defs>
-          <g class="fans">
-            <use href="#penyuka"/><use href="#penyuka" x="50"/><use href="#penyuka" x="100"/><use href="#penyuka" x="150"/>
-            <use href="#penyuka" x="200"/><use href="#penyuka" x="250"/><use href="#penyuka" x="300"/><use href="#penyuka" x="350"/>
-            <use href="#penyuka" y="50"/><use href="#penyuka" x="50" y="50"/><use href="#penyuka" x="100" y="50"/><use href="#penyuka" x="150" y="50"/>
-            <use href="#penyuka" x="200" y="50"/><use href="#penyuka" x="250" y="50"/><use href="#penyuka" x="300" y="50"/><use href="#penyuka" x="350" y="50"/>
-            <use href="#penyuka" y="100"/><use href="#penyuka" x="50" y="100"/><use href="#penyuka" x="100" y="100"/><use href="#penyuka" x="150" y="100"/>
-            <use href="#penyuka" x="200" y="100"/><use href="#penyuka" x="250" y="100"/><use href="#penyuka" x="300" y="100"/><use href="#penyuka" x="350" y="100"/>
-            <use href="#penyuka" y="150"/><use href="#penyuka" x="50" y="150"/><use href="#penyuka" x="100" y="150"/>
-          </g>
-          <g class="others">
-            <use href="#lainnya" x="150" y="150"/><use href="#lainnya" x="200" y="150"/><use href="#lainnya" x="250" y="150"/>
-            <use href="#lainnya" x="300" y="150"/><use href="#lainnya" x="350" y="150"/>
-          </g>
-        </svg>
-    <g transform="translate(22 232)">
-    <rect width="244" height="33" rx="7" stroke="#486fd0" fill="none" stroke-width="1.5"/>
-    <use href="#penyuka" transform="translate(9 6) scale(.42)"/>
-    <text x="37" y="21" font-size="13" font-weight="700">Penyuka fiksi</text>
-    <text x="235" y="21" text-anchor="end" font-size="13"><tspan font-size="16" font-weight="700">27</tspan> orang</text>
+    <g id="bay">
+      <rect width="104" height="107" fill="#91684f"/>
+      <path d="M0 8h104v29H0zm0 37h104v29H0zm0 37h104v25H0z" fill="#825e48"/>
+      <use href="#books" x="2" y="35"/>
+      <use href="#books" transform="translate(102 71) scale(-1 1)"/>
+      <use href="#books" x="2" y="106"/>
+      <path d="M0 0v107m103 0V0M0 37h103M0 73h103" stroke="#d6a06f" stroke-width="5"/>
+    </g>
+    <g id="half-stack">
+      <use href="#bay" transform="matrix(1 -.072 0 1 297 27)"/>
+      <use href="#bay" transform="matrix(.95 -.184 0 1 199 46)"/>
+      <use href="#bay" transform="matrix(.85 -.285 0 1 111 76)"/>
+      <use href="#bay" transform="matrix(.74 -.353 0 1 35 112)"/>
+    </g>
+    <g id="sprig" stroke-linecap="round">
+      <path d="M-21 0Q0-5 21 0" fill="none" stroke="#668d75" stroke-width="3"/>
+      <path d="M0 0Q-20 3-23-11Q-8-12 0 0M0 0Q-6-18 10-18Q11-4 0 0M12-1Q15-13 31-10Q24 1 12-1" fill="#659074"/>
+      <path d="M-10-1Q-8-10-18-16Q-22-6-10-1M0 0Q9-12 18-8Q13 0 0 0" fill="#9eb78b"/>
+    </g>
+    <g id="ivy">
+      <use href="#sprig" x="73" y="96" transform="rotate(-23 73 96)"/>
+      <use href="#sprig" x="114" y="78" transform="rotate(-20 114 78)"/>
+      <use href="#sprig" x="155" y="62" transform="rotate(-16 155 62)"/>
+      <use href="#sprig" x="199" y="49" transform="rotate(-12 199 49)"/>
+      <use href="#sprig" x="246" y="37" transform="rotate(-10 246 37)"/>
+      <use href="#sprig" x="291" y="29" transform="rotate(-8 291 29)"/>
+      <use href="#sprig" x="335" y="24"/>
+      <use href="#sprig" x="378" y="22"/>
+    </g>
+    <g id="lamp">
+      <ellipse cy="1" rx="16" ry="5" fill="#604435"/>
+      <path d="M0 0v-42" stroke="#604435" stroke-width="4"/>
+      <rect x="-13" y="-66" width="26" height="43" rx="7" fill="#fff4cb" stroke="#986343" stroke-width="2"/>
+      <path d="M-7-59v28" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="plant">
+      <ellipse cy="10" rx="24" ry="6" fill="#875534" opacity=".14"/>
+      <path d="M-16-15H16L12 9Q0 14-12 9Z" fill="#c47852"/>
+      <path d="M0-12Q-27-42-32-23Q-25-32-9-10M0-12Q-12-39 1-51Q16-43 0-12M0-12Q19-45 29-28Q17-34 9-11" fill="#4d8064"/>
+      <path d="M0-12Q-5-38-23-41Q-28-22 0-12M0-12Q5-41 20-44Q25-28 0-12" fill="#83a275"/>
+      <rect x="-19" y="-16" width="38" height="6" rx="2" fill="#a65f40"/>
+    </g>
+    <pattern id="parquet" width="48" height="36" patternUnits="userSpaceOnUse">
+      <path d="M0 0 24 18 48 0M0 18 24 36 48 18" fill="none" stroke="#dcc0a3" stroke-width="1.5" opacity=".4"/>
+    </pattern>
+    <g id="side-bench" fill="none" stroke-linecap="round">
+      <path d="M34 329Q104 289 178 290" stroke="#885231" stroke-width="24"/>
+      <path d="M34 318Q104 278 178 279" stroke="#b87949" stroke-width="29"/>
+      <path d="M34 310Q104 270 178 271" stroke="#e7b480" stroke-width="26"/>
+      <path d="M34 312Q104 272 178 273" stroke="#d09563" stroke-width="2"/>
+    </g>
+  </defs>
+  <!-- Parquet floor, curved shelves and planters. -->
+  <path id="floor" d="M6 287C6 148 144 66 400 66S794 148 794 287Q794 497 400 504Q6 497 6 287Z" fill="#f8ead6"/>
+  <path d="M6 287C6 148 144 66 400 66S794 148 794 287Q794 497 400 504Q6 497 6 287Z" fill="url(#parquet)"/>
+  <ellipse cx="400" cy="279" rx="231" ry="132" fill="#fffaf0"/>
+  <ellipse cx="400" cy="279" rx="222" ry="124" fill="none" stroke="#ebd7b9" stroke-width="2"/>
+  <g opacity=".88">
+    <use href="#half-stack"/>
+    <use href="#half-stack" transform="translate(800 0) scale(-1 1)"/>
+    <path d="M33 117Q400-62 767 117" fill="none" stroke="#895535" stroke-width="14"/>
+    <path d="M28 111Q400-69 772 111" fill="none" stroke="#d49869" stroke-width="12"/>
+    <use href="#ivy"/>
+    <use href="#ivy" transform="translate(800 0) scale(-1 1)"/>
   </g>
-<g transform="translate(274 232)">
-    <rect width="244" height="33" rx="7" stroke="#788292" fill="none" stroke-width="1.5"/>
-    <use href="#lainnya" transform="translate(9 6) scale(.42)"/>
-    <text x="37" y="21" font-size="13" font-weight="700">Responden lainnya</text>
-    <text x="235" y="21" text-anchor="end" font-size="13"><tspan font-size="16" font-weight="700">5</tspan> orang</text>
+  <g fill="none" stroke-linecap="round">
+    <path d="M42 223Q400 79 758 223" stroke="#8b5839" stroke-width="25"/>
+    <path d="M42 211Q400 67 758 211" stroke="#bd8154" stroke-width="28"/>
+    <path d="M42 200Q400 56 758 200" stroke="#e7b480" stroke-width="28"/>
+    <path d="M42 203Q400 59 758 203" stroke="#ce935e" stroke-width="2"/>
+  </g>
+  <use href="#lamp" x="42" y="194"/>
+  <use href="#lamp" x="758" y="194"/>
+  <use href="#side-bench"/>
+  <use href="#side-bench" transform="translate(800 0) scale(-1 1)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M42 421Q400 543 758 421" stroke="#8b5839" stroke-width="25"/>
+    <path d="M42 408Q400 530 758 408" stroke="#bd8154" stroke-width="27"/>
+    <path d="M42 397Q400 519 758 397" stroke="#edbb8b" stroke-width="27"/>
+    <path d="M42 397Q400 519 758 397" stroke="#d5996a" stroke-width="2"/>
+  </g>
+  <use href="#plant" x="35" y="400"/>
+  <use href="#plant" x="765" y="400"/>
+</svg>
+
+    <svg x="58" y="61" width="424" height="275.6" fill="black" xmlns="http://www.w3.org/2000/svg" class="readers" id="pembaca" role="img" viewBox="0 0 800 520" aria-labelledby="pictogram-title" stroke-linecap="round" stroke-linejoin="round">
+            <title id="pictogram-title">Setiap pembaca di bangku perpustakaan mewakili satu responden. Sebanyak 27 pembaca berbaju biru menyukai fiksi dan 5 lainnya berbaju putih.</title>
+            <defs>
+              <!-- Coordinates are relative to the seat. The shirt and book inherit the group color. -->
+              <g id="legs-a">
+                <path d="M-15-6Q-24 7-14 14L-6 37H3L-1 10 4 14 10 40H20L17 10Q16 4 9-3Z" fill="#253654"/>
+                <path d="M-4 7L0 19" stroke="#556785" stroke-width="2"/>
+                <path d="M-6 36H3L8 41Q9 44 5 44H-7ZM10 38H20L25 42Q26 45 21 45H10Z" fill="#fffdf6" stroke="#253654" stroke-width="1.8"/>
+              </g>
+              <g id="legs-b">
+                <path d="M-17-6Q-22 6-13 11L-4 15 5 38H15L8 7 2-4Z" fill="#263855"/>
+                <path d="M-6-4L13-6Q24 4 13 12L-13 25-19 17 1 5Z" fill="#405474"/>
+                <path d="M5 37H15L22 41Q24 44 19 44H5ZM-18 16L-13 25-22 31Q-25 32-25 27L-24 20Z" fill="#fffcf5" stroke="#243550" stroke-width="1.8"/>
+              </g>
+              <g id="pullover">
+                <path d="M-13 1Q-15-7-15-16L-22-13Q-23-39-11-43L0-46 11-43Q23-39 22-13L15-16 14 1Q0 5-13 1Z" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M-8-44Q-3-29 8-44" fill="none" stroke="#fff" stroke-width="2"/>
+              </g>
+              <g id="pages">
+                <path d="M-16-25Q-6-27 0-21Q6-27 16-25L14-8 0-3-14-8Z" fill="#fff5db" stroke="#2e4057" stroke-width="1.6"/>
+                <path d="M-18-22L0-17 18-22 15-7 0-2-15-7Z" stroke="currentColor" stroke-width="2"/>
+                <path d="M0-17V-3M-13-17L-5-15" fill="none" stroke="#fff6dc" stroke-width="1.8"/>
+                <path d="M8-19V-11L11-14 13-13 14-21Z" fill="#f5bf5a"/>
+                <path d="M-21-17Q-17-20-13-14L-10-9Q-11-5-17-7L-21-10ZM21-17Q17-20 13-14L10-9Q11-5 17-7L21-10Z" fill="#e5a778" stroke="#593e35" stroke-width="1.3"/>
+              </g>
+              <g id="face">
+                <path d="M-10-58Q-10-69 1-69T12-56L10-48Q8-40 2-40Q-7-40-10-52Z" fill="#e9ae81"/>
+                <path d="M-4-51l2 1m7 0 2-1" fill="none" stroke="#382d2b" stroke-width="1.8"/>
+              </g>
+              <g id="short-hair">
+                <use href="#face"/>
+                <path d="M-11-49Q-17-60-10-65Q-6-73 5-70Q16-69 13-54L9-59Q2-55-5-57L-7-50Z" fill="#253147"/>
+              </g>
+              <g id="bun">
+                <circle cx="-10" cy="-66" r="8" fill="#362d35"/>
+                <use href="#face"/>
+                <path d="M-9-46Q-21-63-6-69Q11-75 14-55Q8-54 3-62Q-2-55-8-54Z" fill="#362d35"/>
+              </g>
+              <g id="scarf">
+                <path d="M-17-40Q-15-70-2-70Q13-73 15-47L19-36 3-30-17-37Z" fill="currentColor"/>
+                <use href="#face" transform="translate(1 -4) scale(.92)"/>
+                <path d="M-14-50Q-12-70 0-69T14-51Q6-55 1-61Q-6-55-14-50Z" fill="currentColor"/>
+                <path d="M-9-44Q-4-37 8-36" stroke="#fff" stroke-width="1.5" opacity=".7" fill="none"/>
+              </g>
+              <g id="curly">
+                <use href="#face"/>
+                <path d="M-11-49Q-18-50-15-57Q-20-65-11-67Q-9-74-2-71Q5-77 9-70Q18-71 15-63Q20-56 12-54L9-58Q5-55 1-58Q-4-54-8-56Z" fill="#332d31"/>
+                <path d="M-8-52h7q0 7-6 3Zm11 0h7q0 7-6 3Zm-4 1h4" stroke="#2b303c" stroke-width="1.6" fill="none"/>
+              </g>
+              <g id="reader-a">
+                <use href="#legs-a"/><use href="#pullover"/><use href="#short-hair" transform="rotate(9 0 -44)"/><use href="#pages" transform="translate(1 -2) rotate(-7 0 -15)"/>
+              </g>
+              <g id="reader-b">
+                <use href="#legs-b"/><use href="#pullover"/><use href="#scarf"/><use href="#pages" transform="rotate(6 0 -15)"/>
+              </g>
+              <g id="reader-c">
+                <use href="#legs-b"/><use href="#pullover"/><use href="#bun" transform="rotate(12 0 -45)"/><use href="#pages" transform="translate(1 -5) rotate(-6 0 -15)"/>
+              </g>
+              <g id="reader-d">
+                <use href="#legs-a"/><use href="#pullover"/><use href="#curly" transform="rotate(-7 0 -44)"/><use href="#pages" transform="translate(-1 3) rotate(9 0 -15)"/>
+              </g>
+              <g id="reader-e" transform="scale(-1 1)"><use href="#reader-a"/></g>
+              <g id="reader-f" transform="scale(-1 1)"><use href="#reader-c"/></g>
+              <g id="reader-g" transform="scale(-1 1)"><use href="#reader-b"/></g>
+              <g id="reader-h" transform="scale(-1 1)"><use href="#reader-d"/></g>
+            </defs>
+            <g class="fans" color="#183f82" fill="#3874c7">
+              <use href="#reader-e" x="85" y="181"/>
+              <use href="#reader-c" x="142" y="165"/>
+              <use href="#reader-g" x="199" y="151"/>
+              <use href="#reader-b" x="256" y="140"/>
+              <use href="#reader-d" x="313" y="132"/>
+              <use href="#reader-h" x="370" y="129"/>
+              <use href="#reader-f" x="430" y="129"/>
+              <use href="#reader-a" x="487" y="132"/>
+              <use href="#reader-g" x="544" y="140"/>
+              <use href="#reader-e" x="601" y="151"/>
+              <use href="#reader-c" x="658" y="165"/>
+              <use href="#reader-a" x="715" y="181"/>
+              <use href="#reader-b" x="37" y="304"/>
+              <use href="#reader-d" x="111" y="290"/>
+              <use href="#reader-a" x="172" y="275"/>
+              <use href="#reader-f" x="628" y="275"/>
+              <use href="#reader-h" x="689" y="290"/>
+              <use href="#reader-g" x="763" y="304"/>
+              <use href="#reader-g" x="75" y="411"/>
+              <use href="#reader-a" x="125" y="422"/>
+              <use href="#reader-d" x="175" y="434"/>
+              <use href="#reader-b" x="225" y="443"/>
+              <use href="#reader-c" x="275" y="451"/>
+              <use href="#reader-e" x="325" y="455"/>
+              <use href="#reader-h" x="375" y="458"/>
+              <use href="#reader-f" x="425" y="458"/>
+              <use href="#reader-d" x="475" y="455"/>
+            </g>
+            <g class="others" color="#697584" fill="#ffffff">
+              <use href="#reader-c" x="525" y="451"/>
+              <use href="#reader-g" x="575" y="443"/>
+              <use href="#reader-a" x="625" y="434"/>
+              <use href="#reader-e" x="675" y="422"/>
+              <use href="#reader-b" x="725" y="411"/>
+            </g>
+          </svg>
+    <g text-anchor="middle">
+      <text x="270" y="206" letter-spacing="-2.5" font-weight="700" font-size="57" fill="#183f82">84,38<tspan font-size="38" dx="2" dy="-13">%</tspan></text>
+      <text x="270" y="231" font-weight="700" font-size="18">27 dari 32 responden</text>
+      <text x="270" y="252" font-size="18">menyukai buku fiksi.</text>
+    </g>
+    <g transform="translate(22 341)">
+    <rect width="244" height="30" rx="5" stroke="#dedbd4" fill="none"/>
+    <path d="M8 3Q12 8 16 3L22 6 20 12 17 11V21H7V11L4 12 2 6Z" transform="translate(8 5) scale(.82)" stroke-linejoin="round" stroke-width="2" fill="#3874c7" stroke="#183f82"/>
+    <text x="34" y="20" font-size="13" font-weight="700">Penyuka fiksi</text>
+    <text x="235" y="20" text-anchor="end" font-size="13"><tspan font-size="16" font-weight="700">27</tspan> orang</text>
+  </g>
+<g transform="translate(274 341)">
+    <rect width="244" height="30" rx="5" stroke="#dedbd4" fill="none"/>
+    <path d="M8 3Q12 8 16 3L22 6 20 12 17 11V21H7V11L4 12 2 6Z" transform="translate(8 5) scale(.82)" stroke-linejoin="round" stroke-width="2" fill="#fff" stroke="#697584"/>
+    <text x="34" y="20" font-size="13" font-weight="700">Responden lainnya</text>
+    <text x="235" y="20" text-anchor="end" font-size="13"><tspan font-size="16" font-weight="700">5</tspan> orang</text>
   </g>
   </g>
   <g id="penulis">
-    <text x="22" y="297" font-size="19" font-weight="700">Penulis favorit responden</text>
-    <text x="22" y="317" fill="#595959">Di antara delapan penulis berikut, Tere Liye paling banyak dipilih.</text>
-    <rect x="22" y="327" width="496" height="240" rx="7" stroke="#486fd0" fill="none" stroke-width="1.5"/>
-    <g transform="translate(31 342)">
+    <text x="22" y="395" font-size="18" font-weight="700">Penulis favorit responden</text>
+    <text x="22" y="412" fill="#595959">Dari delapan penulis ini, Tere Liye paling banyak dipilih (6,59%).</text>
+    <g transform="translate(22 431)">
       <text y="5">Tere Liye</text>
-      <rect x="130" y="-7" width="292" height="14" rx="2" fill="#486fd0"/>
-      <path d="M135 -7v14m4 0v-14M417 -7v14m-4 0v-14" stroke="#ffdb83"/>
-      <text x="478" y="5" text-anchor="end" font-weight="700">6,59%</text>
+      <rect x="130" y="-5.5" width="312" height="11" rx="1.5" fill="#3874c7"/>
+      <path d="M135 -5.5v11m4 0v-11M437 -5.5v11m-4 0v-11" stroke="#ffdb83"/>
+      <text x="496" y="5" text-anchor="end" font-weight="700">6,59%</text>
     </g>
-<g transform="translate(31 372)"><path d="M-9 -15h496" stroke="#d9d9d9"/>
+<g transform="translate(22 454.5)"><path d="M0 -11.75h496" stroke="#dedbd4"/>
       <text y="5">J.K. Rowling</text>
-      <rect x="130" y="-7" width="146.2215477996965" height="14" rx="2" fill="#486fd0"/>
-      <path d="M135 -7v14m4 0v-14M271.2215477996965 -7v14m-4 0v-14" stroke="#ffdb83"/>
-      <text x="478" y="5" text-anchor="end" font-weight="700">3,3%</text>
+      <rect x="130" y="-5.5" width="156.23672230652502" height="11" rx="1.5" fill="#3874c7"/>
+      <path d="M135 -5.5v11m4 0v-11M281.23672230652505 -5.5v11m-4 0v-11" stroke="#ffdb83"/>
+      <text x="496" y="5" text-anchor="end" font-weight="700">3,3%</text>
     </g>
-<g transform="translate(31 402)"><path d="M-9 -15h496" stroke="#d9d9d9"/>
+<g transform="translate(22 478)"><path d="M0 -11.75h496" stroke="#dedbd4"/>
       <text y="5">Agatha Christie</text>
-      <rect x="130" y="-7" width="97.48103186646435" height="14" rx="2" fill="#486fd0"/>
-      <path d="M135 -7v14m4 0v-14M222.48103186646435 -7v14m-4 0v-14" stroke="#ffdb83"/>
-      <text x="478" y="5" text-anchor="end" font-weight="700">2,2%</text>
+      <rect x="130" y="-5.5" width="104.15781487101671" height="11" rx="1.5" fill="#3874c7"/>
+      <path d="M135 -5.5v11m4 0v-11M229.1578148710167 -5.5v11m-4 0v-11" stroke="#ffdb83"/>
+      <text x="496" y="5" text-anchor="end" font-weight="700">2,2%</text>
     </g>
-<g transform="translate(31 432)"><path d="M-9 -15h496" stroke="#d9d9d9"/>
+<g transform="translate(22 501.5)"><path d="M0 -11.75h496" stroke="#dedbd4"/>
       <text y="5">Andreas Kurniawan</text>
-      <rect x="130" y="-7" width="97.48103186646435" height="14" rx="2" fill="#486fd0"/>
-      <path d="M135 -7v14m4 0v-14M222.48103186646435 -7v14m-4 0v-14" stroke="#ffdb83"/>
-      <text x="478" y="5" text-anchor="end" font-weight="700">2,2%</text>
+      <rect x="130" y="-5.5" width="104.15781487101671" height="11" rx="1.5" fill="#3874c7"/>
+      <path d="M135 -5.5v11m4 0v-11M229.1578148710167 -5.5v11m-4 0v-11" stroke="#ffdb83"/>
+      <text x="496" y="5" text-anchor="end" font-weight="700">2,2%</text>
     </g>
-<g transform="translate(31 462)"><path d="M-9 -15h496" stroke="#d9d9d9"/>
+<g transform="translate(22 525)"><path d="M0 -11.75h496" stroke="#dedbd4"/>
       <text y="5">Franz Kafka</text>
-      <rect x="130" y="-7" width="97.48103186646435" height="14" rx="2" fill="#486fd0"/>
-      <path d="M135 -7v14m4 0v-14M222.48103186646435 -7v14m-4 0v-14" stroke="#ffdb83"/>
-      <text x="478" y="5" text-anchor="end" font-weight="700">2,2%</text>
+      <rect x="130" y="-5.5" width="104.15781487101671" height="11" rx="1.5" fill="#3874c7"/>
+      <path d="M135 -5.5v11m4 0v-11M229.1578148710167 -5.5v11m-4 0v-11" stroke="#ffdb83"/>
+      <text x="496" y="5" text-anchor="end" font-weight="700">2,2%</text>
     </g>
-<g transform="translate(31 492)"><path d="M-9 -15h496" stroke="#d9d9d9"/>
+<g transform="translate(22 548.5)"><path d="M0 -11.75h496" stroke="#dedbd4"/>
       <text y="5">Keigo Higashino</text>
-      <rect x="130" y="-7" width="97.48103186646435" height="14" rx="2" fill="#486fd0"/>
-      <path d="M135 -7v14m4 0v-14M222.48103186646435 -7v14m-4 0v-14" stroke="#ffdb83"/>
-      <text x="478" y="5" text-anchor="end" font-weight="700">2,2%</text>
+      <rect x="130" y="-5.5" width="104.15781487101671" height="11" rx="1.5" fill="#3874c7"/>
+      <path d="M135 -5.5v11m4 0v-11M229.1578148710167 -5.5v11m-4 0v-11" stroke="#ffdb83"/>
+      <text x="496" y="5" text-anchor="end" font-weight="700">2,2%</text>
     </g>
-<g transform="translate(31 522)"><path d="M-9 -15h496" stroke="#d9d9d9"/>
+<g transform="translate(22 572)"><path d="M0 -11.75h496" stroke="#dedbd4"/>
       <text y="5">Leila S Chudori</text>
-      <rect x="130" y="-7" width="97.48103186646435" height="14" rx="2" fill="#486fd0"/>
-      <path d="M135 -7v14m4 0v-14M222.48103186646435 -7v14m-4 0v-14" stroke="#ffdb83"/>
-      <text x="478" y="5" text-anchor="end" font-weight="700">2,2%</text>
+      <rect x="130" y="-5.5" width="104.15781487101671" height="11" rx="1.5" fill="#3874c7"/>
+      <path d="M135 -5.5v11m4 0v-11M229.1578148710167 -5.5v11m-4 0v-11" stroke="#ffdb83"/>
+      <text x="496" y="5" text-anchor="end" font-weight="700">2,2%</text>
     </g>
-<g transform="translate(31 552)"><path d="M-9 -15h496" stroke="#d9d9d9"/>
+<g transform="translate(22 595.5)"><path d="M0 -11.75h496" stroke="#dedbd4"/>
       <text y="5">Rick Riordan</text>
-      <rect x="130" y="-7" width="97.48103186646435" height="14" rx="2" fill="#486fd0"/>
-      <path d="M135 -7v14m4 0v-14M222.48103186646435 -7v14m-4 0v-14" stroke="#ffdb83"/>
-      <text x="478" y="5" text-anchor="end" font-weight="700">2,2%</text>
+      <rect x="130" y="-5.5" width="104.15781487101671" height="11" rx="1.5" fill="#3874c7"/>
+      <path d="M135 -5.5v11m4 0v-11M229.1578148710167 -5.5v11m-4 0v-11" stroke="#ffdb83"/>
+      <text x="496" y="5" text-anchor="end" font-weight="700">2,2%</text>
     </g>
+    <path d="M22 608h496" stroke="#dedbd4"/>
   </g>
-  <g id="catatan" fill="#595959" font-size="12"><text x="22" y="590"><tspan font-weight="700">Metodologi:</tspan> Responden dipilih berdasarkan kesediaan berpartisipasi. Survei deskriptif ini</text>
-<text x="22" y="605">memberikan gambaran awal tentang preferensi membaca responden dan tidak mewakili</text>
-<text x="22" y="620">populasi secara keseluruhan.</text>
-<text x="22" y="639"><tspan font-weight="700">Catatan:</tspan> Persentase penulis disajikan sesuai hasil survei. Data yang tersedia tidak</text>
-<text x="22" y="654">mencantumkan dasar penghitungannya.</text></g>
+  <g id="catatan" fill="#595959" font-size="12"><text x="22" y="624"><tspan font-weight="700">Metodologi:</tspan> Sebanyak 32 orang di Jakarta mengikuti survei ini secara sukarela. Hasilnya tidak</text>
+<text x="22" y="638">mewakili populasi secara keseluruhan.</text>
+<text x="22" y="656"><tspan font-weight="700">Catatan:</tspan> Data yang tersedia tidak mencantumkan dasar penghitungan persentase penulis.</text></g>
 </svg>
