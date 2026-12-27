@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 540 675" xml:lang="id" font-family="PT Sans, Arial, sans-serif" font-size="14" fill="#202634">
-  <title>Buku Favorit Generasi Z</title>
+  <title>Buku Favorit Responden Gen Z</title>
   <metadata>Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name "Lora".
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
@@ -210,7 +210,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </style>
   <rect width="540" height="675" fill="#fff"/>
   <g id="judul">
-    <text x="22" y="33" font-family="Lora, Georgia, serif" font-weight="700" font-size="24">Buku Favorit Generasi Z</text>
+    <text x="22" y="33" font-family="Lora, Georgia, serif" font-weight="700" font-size="24">Buku Favorit Responden Gen Z</text>
     <text x="22" y="53" fill="#595959">Survei terhadap 32 responden di Jakarta, 15 Desember 2026.</text>
   </g>
   <g id="fiksi">
@@ -433,53 +433,52 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   </g>
   <g id="penulis">
     <text x="22" y="395" font-size="18" font-weight="700">Penulis favorit responden</text>
-    <text x="22" y="412" fill="#595959">Tere Liye memimpin daftar ini (6,59%).</text>
-    <g transform="translate(22 431)">
+    <g transform="translate(22 418)">
       <text y="5">Tere Liye</text>
-      <rect x="130" y="-5.5" width="312" height="11" rx="1.5" fill="#3874c7"/>
-      <path d="M135 -5.5v11m4 0v-11M437 -5.5v11m-4 0v-11" stroke="#ffdb83"/>
+      <rect x="130" y="-7.5" width="312" height="15" rx="1.5" fill="#3874c7"/>
+      <path d="M135 -7.5v15m4 0v-15M437 -7.5v15m-4 0v-15" stroke="#ffdb83"/>
       <text x="496" y="5" text-anchor="end" font-weight="700">6,59%</text>
     </g>
-<g transform="translate(22 454.5)"><path d="M0 -11.75h496" stroke="#dedbd4"/>
+<g transform="translate(22 443)"><path d="M0 -12.5h496" stroke="#dedbd4"/>
       <text y="5">J.K. Rowling</text>
-      <rect x="130" y="-5.5" width="156.23672230652502" height="11" rx="1.5" fill="#3874c7"/>
-      <path d="M135 -5.5v11m4 0v-11M281.23672230652505 -5.5v11m-4 0v-11" stroke="#ffdb83"/>
+      <rect x="130" y="-7.5" width="156.23672230652502" height="15" rx="1.5" fill="#3874c7"/>
+      <path d="M135 -7.5v15m4 0v-15M281.23672230652505 -7.5v15m-4 0v-15" stroke="#ffdb83"/>
       <text x="496" y="5" text-anchor="end" font-weight="700">3,3%</text>
     </g>
-<g transform="translate(22 478)"><path d="M0 -11.75h496" stroke="#dedbd4"/>
+<g transform="translate(22 468)"><path d="M0 -12.5h496" stroke="#dedbd4"/>
       <text y="5">Agatha Christie</text>
-      <rect x="130" y="-5.5" width="104.15781487101671" height="11" rx="1.5" fill="#3874c7"/>
-      <path d="M135 -5.5v11m4 0v-11M229.1578148710167 -5.5v11m-4 0v-11" stroke="#ffdb83"/>
+      <rect x="130" y="-7.5" width="104.15781487101671" height="15" rx="1.5" fill="#3874c7"/>
+      <path d="M135 -7.5v15m4 0v-15M229.1578148710167 -7.5v15m-4 0v-15" stroke="#ffdb83"/>
       <text x="496" y="5" text-anchor="end" font-weight="700">2,2%</text>
     </g>
-<g transform="translate(22 501.5)"><path d="M0 -11.75h496" stroke="#dedbd4"/>
+<g transform="translate(22 493)"><path d="M0 -12.5h496" stroke="#dedbd4"/>
       <text y="5">Andreas Kurniawan</text>
-      <rect x="130" y="-5.5" width="104.15781487101671" height="11" rx="1.5" fill="#3874c7"/>
-      <path d="M135 -5.5v11m4 0v-11M229.1578148710167 -5.5v11m-4 0v-11" stroke="#ffdb83"/>
+      <rect x="130" y="-7.5" width="104.15781487101671" height="15" rx="1.5" fill="#3874c7"/>
+      <path d="M135 -7.5v15m4 0v-15M229.1578148710167 -7.5v15m-4 0v-15" stroke="#ffdb83"/>
       <text x="496" y="5" text-anchor="end" font-weight="700">2,2%</text>
     </g>
-<g transform="translate(22 525)"><path d="M0 -11.75h496" stroke="#dedbd4"/>
+<g transform="translate(22 518)"><path d="M0 -12.5h496" stroke="#dedbd4"/>
       <text y="5">Franz Kafka</text>
-      <rect x="130" y="-5.5" width="104.15781487101671" height="11" rx="1.5" fill="#3874c7"/>
-      <path d="M135 -5.5v11m4 0v-11M229.1578148710167 -5.5v11m-4 0v-11" stroke="#ffdb83"/>
+      <rect x="130" y="-7.5" width="104.15781487101671" height="15" rx="1.5" fill="#3874c7"/>
+      <path d="M135 -7.5v15m4 0v-15M229.1578148710167 -7.5v15m-4 0v-15" stroke="#ffdb83"/>
       <text x="496" y="5" text-anchor="end" font-weight="700">2,2%</text>
     </g>
-<g transform="translate(22 548.5)"><path d="M0 -11.75h496" stroke="#dedbd4"/>
+<g transform="translate(22 543)"><path d="M0 -12.5h496" stroke="#dedbd4"/>
       <text y="5">Keigo Higashino</text>
-      <rect x="130" y="-5.5" width="104.15781487101671" height="11" rx="1.5" fill="#3874c7"/>
-      <path d="M135 -5.5v11m4 0v-11M229.1578148710167 -5.5v11m-4 0v-11" stroke="#ffdb83"/>
+      <rect x="130" y="-7.5" width="104.15781487101671" height="15" rx="1.5" fill="#3874c7"/>
+      <path d="M135 -7.5v15m4 0v-15M229.1578148710167 -7.5v15m-4 0v-15" stroke="#ffdb83"/>
       <text x="496" y="5" text-anchor="end" font-weight="700">2,2%</text>
     </g>
-<g transform="translate(22 572)"><path d="M0 -11.75h496" stroke="#dedbd4"/>
+<g transform="translate(22 568)"><path d="M0 -12.5h496" stroke="#dedbd4"/>
       <text y="5">Leila S Chudori</text>
-      <rect x="130" y="-5.5" width="104.15781487101671" height="11" rx="1.5" fill="#3874c7"/>
-      <path d="M135 -5.5v11m4 0v-11M229.1578148710167 -5.5v11m-4 0v-11" stroke="#ffdb83"/>
+      <rect x="130" y="-7.5" width="104.15781487101671" height="15" rx="1.5" fill="#3874c7"/>
+      <path d="M135 -7.5v15m4 0v-15M229.1578148710167 -7.5v15m-4 0v-15" stroke="#ffdb83"/>
       <text x="496" y="5" text-anchor="end" font-weight="700">2,2%</text>
     </g>
-<g transform="translate(22 595.5)"><path d="M0 -11.75h496" stroke="#dedbd4"/>
+<g transform="translate(22 593)"><path d="M0 -12.5h496" stroke="#dedbd4"/>
       <text y="5">Rick Riordan</text>
-      <rect x="130" y="-5.5" width="104.15781487101671" height="11" rx="1.5" fill="#3874c7"/>
-      <path d="M135 -5.5v11m4 0v-11M229.1578148710167 -5.5v11m-4 0v-11" stroke="#ffdb83"/>
+      <rect x="130" y="-7.5" width="104.15781487101671" height="15" rx="1.5" fill="#3874c7"/>
+      <path d="M135 -7.5v15m4 0v-15M229.1578148710167 -7.5v15m-4 0v-15" stroke="#ffdb83"/>
       <text x="496" y="5" text-anchor="end" font-weight="700">2,2%</text>
     </g>
     <path d="M22 608h496" stroke="#dedbd4"/>

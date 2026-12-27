@@ -19,7 +19,7 @@ h1 {
   text-wrap: balance;
 }
 h2 { font-size: var(--section); line-height: var(--tight); }
-.deck, .insight { margin-top: var(--sm); color: var(--muted); text-wrap: pretty; }
+.deck { margin-top: var(--sm); color: var(--muted); text-wrap: pretty; }
 time { white-space: nowrap; }
 .charts { display: grid; gap: var(--block); margin-block: var(--lg) var(--block); }
 .scene { position: relative; container-type: inline-size; }
@@ -132,6 +132,46 @@ td b { vertical-align: middle; white-space: nowrap; }
 }
 .bar::before { left: var(--binding-inset); }
 .bar::after { right: var(--binding-inset); }
+.bar-target { display: none; }
+@media screen {
+  td:has(.bar-target) { position: relative; }
+  td:has(.bar-target) .bar {
+    width: calc(100% * var(--share) / var(--maximum));
+    margin-top: 0;
+    background: var(--deep);
+  }
+  .bar-target {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .bar-target:focus-visible { outline: var(--stroke) solid var(--blue); }
+  .bar-target + b { display: none; }
+  .bar-target[aria-expanded="true"] + b {
+    display: block;
+    position: absolute;
+    z-index: 1;
+    pointer-events: none;
+    top: 50%;
+    transform: translateY(-50%);
+    left: min(calc(100% - var(--bubble-width)), calc(100% * var(--share) / var(--maximum) + var(--sm)));
+    width: var(--bubble-width);
+    padding-block: var(--stroke);
+    border-radius: var(--corner);
+    background: var(--ink);
+    color: var(--paper);
+    text-align: center;
+    box-shadow: var(--shadow);
+  }
+  td:has([aria-expanded="true"]) .bar { background: var(--blue); }
+}
 @media (hover: hover) {
   tr:hover { background: var(--highlight); }
   tr:hover .bar { background: var(--deep); }
@@ -146,7 +186,7 @@ footer {
 footer p + p { margin-top: var(--sm); }
 
 @media screen and (max-width: 36em) {
-  .deck, .insight { margin-top: var(--xs); font-size: var(--note); }
+  .deck { margin-top: var(--xs); font-size: var(--note); }
   .deck span { display: none; }
   .charts { margin-top: var(--sm); }
   .scene {

@@ -148,6 +148,32 @@ try {
   await checkLegend('');
   console.log('Verified legend hover, touch toggle, Enter and Escape.');
 
+  assert.equal(await live.locator('h1').innerText(), 'Buku Favorit Responden Gen Z');
+  assert.equal(await live.locator('.insight').count(), 0);
+  const targets = live.locator('.bar-target');
+  const bubbles = live.locator('td b:visible');
+  assert.equal(await bubbles.count(), 0);
+  for (const [index, [, value]] of authors.entries()) {
+    const target = targets.nth(index);
+    await target.tap();
+    assert.deepEqual(await bubbles.allTextContents(), [value]);
+    const row = await target.boundingBox(), bubble = await bubbles.boundingBox();
+    assert.ok(bubble.y >= row.y && bubble.y + bubble.height <= row.y + row.height);
+    assert.ok(bubble.x >= row.x && bubble.x + bubble.width <= row.x + row.width + 1);
+  }
+  await targets.last().tap();
+  assert.equal(await bubbles.count(), 0);
+  await targets.first().press('Enter');
+  assert.deepEqual(await bubbles.allTextContents(), ['6,59%']);
+  await live.keyboard.press('Escape');
+  assert.equal(await bubbles.count(), 0);
+  await targets.first().tap();
+  await live.locator('h1').tap();
+  assert.equal(await bubbles.count(), 0);
+  await live.emulateMedia({ media: 'print' });
+  assert.deepEqual(await bubbles.allTextContents(), authors.map(([, value]) => value));
+  console.log('Verified eight author popups, dismissal and print labels.');
+
   await page.goto(file('exports/buku-favorit.svg').href);
   assert.equal(await page.locator('parsererror').count(), 0);
   assert.equal(await page.locator('#pembaca .fans > use').count(), 27);

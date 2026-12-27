@@ -1,4 +1,4 @@
-# Buku Favorit Generasi Z
+# Buku Favorit Responden Gen Z
 
 Buka `index.html` langsung, atau jalankan `npm start` lalu buka **http://127.0.0.1:4173/** di komputer ini. Server pratinjau hanya menerima koneksi lokal. Grafik, teks, dan fon tersedia tanpa koneksi internet.
 
@@ -15,6 +15,8 @@ Grafik mengikuti lebar kolom artikel. Tinggi iframe menyesuaikan otomatis setela
 
 - `exports/buku-favorit-ponsel.png` untuk kolom ponsel, diambil dari tampilan 390 piksel dengan resolusi 3×.
 - `exports/buku-favorit.png` atau `exports/buku-favorit.svg` untuk format 4:5 (1080 × 1350). SVG memuat teks yang dapat disunting dan fon tertanam.
+
+Ketuk batang penulis untuk melihat persentasenya. Ketuk kembali, ketuk di luar batang, atau tekan `Esc` untuk menutupnya. Versi cetak dan gambar tetap menampilkan semua angka.
 
 Ketuk **Penyuka fiksi** atau **Responden lainnya** untuk menyorot kelompok yang dipilih. Ketuk sekali lagi atau tekan `Esc` untuk melihat semua responden. Angka dan keterangan tetap terbaca tanpa interaksi.
 

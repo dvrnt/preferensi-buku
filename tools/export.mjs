@@ -37,7 +37,7 @@ try {
         name: button.querySelector('span').innerText,
         amount: button.querySelector('span:last-child').innerText,
       })),
-      heading: text('h2'), insight: text('.insight'), rows, notes,
+      heading: text('h2'), rows, notes,
       colors: Object.fromEntries(['ink', 'muted', 'paper', 'rule', 'outline', 'blue', 'deep', 'foil'].map(k => [k, color(k)])),
     };
   });
@@ -63,10 +63,10 @@ try {
   const maximum = Math.max(...data.rows.map(row => row.share));
   const bars = data.rows.map(({ name, label, share }, i) => {
     const width = 312 * share / maximum;
-    return `<g transform="translate(22 ${431 + i * 23.5})">${i ? `<path d="M0 -11.75h496" stroke="${c.rule}"/>` : ''}
+    return `<g transform="translate(22 ${418 + i * 25})">${i ? `<path d="M0 -12.5h496" stroke="${c.rule}"/>` : ''}
       <text y="5">${escape(name)}</text>
-      <rect x="130" y="-5.5" width="${width}" height="11" rx="1.5" fill="${c.blue}"/>
-      <path d="M135 -5.5v11m4 0v-11M${125 + width} -5.5v11m-4 0v-11" stroke="${c.foil}"/>
+      <rect x="130" y="-7.5" width="${width}" height="15" rx="1.5" fill="${c.blue}"/>
+      <path d="M135 -7.5v15m4 0v-15M${125 + width} -7.5v15m-4 0v-15" stroke="${c.foil}"/>
       <text x="496" y="5" text-anchor="end" font-weight="700">${escape(label)}</text>
     </g>`;
   });
@@ -102,7 +102,6 @@ try {
   </g>
   <g id="penulis">
     <text x="22" y="395" font-size="18" font-weight="700">${escape(data.heading)}</text>
-    <text x="22" y="412" fill="${c.muted}">${escape(data.insight)}</text>
     ${bars.join('\n')}
     <path d="M22 608h496" stroke="${c.rule}"/>
   </g>
@@ -124,7 +123,7 @@ try {
 
   // Capture the responsive article itself, including its methodology and notes.
   const phone = await browser.newPage({
-    viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true,
+    viewport: { width: 390, height: 844 }, javaScriptEnabled: false, deviceScaleFactor: 3, isMobile: true, hasTouch: true,
   });
   await phone.goto(new URL('index.html', root).href);
   await phone.evaluate(() => document.fonts.ready);
